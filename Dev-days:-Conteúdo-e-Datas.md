@@ -1,4 +1,4 @@
-#O que é?
+#Redu Dev-days
 A proposta do dev-day é incentivar a troca de conhecimentos e experiências entre a equipe de desenvolvimento do Redu. É um evento aberto e colaborativo que acontece geralmente fora do horário normal de trabalho.
 
 ##Quem pode colaborar?

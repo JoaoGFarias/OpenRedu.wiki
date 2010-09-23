@@ -4,11 +4,9 @@ A proposta do dev-day é incentivar a troca de conhecimentos e experiências ent
 ##Quem pode colaborar?
 Qualquer pessoa disposta a contagiar os demais membros da equipe com alguma ideia. Seja através tópicos técnicos ou não técnicos, boas práticas, novas ferramentas e metodologias, o Redu Dev-day é o momento certo para espalhar uma nova ideia.
 
-##Confirmadas
-
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
 
-###Redu 101
+##Redu 101
 *por Cassio Melo*
 
 **Descrição:**
@@ -23,7 +21,7 @@ Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis
 5. Visao Geral dos Competidores
 7. Visao Futura
 
-###CSS no Redu
+##CSS no Redu
 *por Guilherme Cavalcanti*
 
 **Descrição:**

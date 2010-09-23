@@ -6,7 +6,7 @@ Qualquer pessoa disposta a contagiar os demais membros da equipe com alguma idei
 
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
 
-##Redu 101
+##Redu 101 (02/10/2010)
 *por Cassio Melo*
 
 **Descrição:**

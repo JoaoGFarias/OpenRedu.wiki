@@ -1,6 +1,12 @@
-#Confirmadas
+#O que é?
+A proposta do dev-day é incentivar a troca de conhecimentos e experiências entre a equipe de desenvolvimento do Redu. É um evento aberto e colaborativo que acontece geralmente fora do horário normal de trabalho.
 
-##Redu 101
+##Quem pode colaborar?
+Qualquer pessoa disposta a contagiar os demais membros da equipe com alguma ideia. Seja através tópicos técnicos ou não técnicos, boas práticas, novas ferramentas e metodologias, o Redu Dev-day é o momento certo para espalhar uma nova ideia.
+
+##Confirmadas
+
+###Redu 101
 *por Cassio Melo*
 
 **Descrição:**
@@ -15,7 +21,7 @@
 5. Visao Geral dos Competidores
 7. Visao Futura
 
-##CSS no Redu
+###CSS no Redu
 *por Guilherme Cavalcanti*
 
 **Descrição:**
@@ -29,19 +35,16 @@
 5. Metodologia
 6. Hands on: <funcionalidade do redu>
 
+##Up coming
 
-
-
-#Up coming
-
-##Scrum 101
+###Scrum 101
 *por André Diniz*
 
 Descrição:
 
 Conteúdo:
 
-##Boas Práticas: Otimização
+###Boas Práticas: Otimização
 *por*
 
 Descrição:
@@ -55,14 +58,14 @@ Descrição:
 
 Conteúdo:
 
-##Testes com Rails
+###Testes com Rails
 *por Guilherme Cavalcanti*
 
 Descrição:
 
 Conteúdo:
 
-##Deployment de Aplicações Rails
+###Deployment de Aplicações Rails
 *por Guilherme Cavalcanti*
 
 Descrição:

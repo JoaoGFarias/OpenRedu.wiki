@@ -6,6 +6,8 @@ Qualquer pessoa disposta a contagiar os demais membros da equipe com alguma idei
 
 ##Confirmadas
 
+Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
+
 ###Redu 101
 *por Cassio Melo*
 

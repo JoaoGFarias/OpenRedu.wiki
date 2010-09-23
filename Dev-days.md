@@ -20,6 +20,7 @@ Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis
 5. Estado Atual
 5. Visao Geral dos Competidores
 7. Visao Futura
+8. Despedida de Cássio!
 
 ##CSS no Redu
 *por Guilherme Cavalcanti*

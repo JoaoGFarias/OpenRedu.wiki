@@ -37,7 +37,7 @@ Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis
 5. Metodologia
 6. Hands on: <funcionalidade do redu>
 
-##Up coming
+##Upcoming
 
 ###Scrum 101
 *por André Diniz*

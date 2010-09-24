@@ -37,6 +37,18 @@ Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis
 6. Hands on: <funcionalidade do redu>
 
 ##Upcoming
+###jQuery 101
+*por Guilherme Cavalcanti* 
+
+Descrição: Conceitos básicos de JavaScript e jQuery.
+
+Conteúdo:
+
+1. JavaScript
+2. O bom, o ruim e o feio
+2. DOM
+3. Manipulação do DOM
+4. Eventos
 
 ###Scrum 101
 *por André Diniz*

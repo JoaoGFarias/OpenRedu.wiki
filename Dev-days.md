@@ -2,7 +2,10 @@
 A proposta do dev-day é incentivar a troca de conhecimentos e experiências entre a equipe de desenvolvimento do Redu. É um evento aberto e colaborativo que acontece geralmente fora do horário normal de trabalho.
 
 ##Quem pode colaborar?
-Qualquer pessoa disposta a contagiar os demais membros da equipe com alguma ideia. Seja através tópicos técnicos ou não técnicos, boas práticas, novas ferramentas e metodologias, o Redu Dev-day é o momento certo para espalhar uma nova ideia.
+Qualquer pessoa disposta a contagiar os demais membros da equipe com uma boa ideia. Seja através tópicos técnicos ou não técnicos, boas práticas, novas ferramentas e metodologias, o Redu Dev-day é o momento certo para espalhar ideias valiosas.
+
+##Como colaborar?
+Para sugerir um tema, basta adicionar um novo tópico na seção [[Upcoming]]
 
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
 
@@ -86,13 +89,6 @@ Descrição:
 Conteúdo:
 
 ###Rails 3
-*por*
-
-Descrição:
-
-Conteúdo:
-
-###HTML 5
 *por*
 
 Descrição:

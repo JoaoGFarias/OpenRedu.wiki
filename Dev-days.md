@@ -5,7 +5,7 @@ A proposta do dev-day é incentivar a troca de conhecimentos e experiências ent
 Qualquer pessoa disposta a contagiar os demais membros da equipe com uma boa ideia. Seja através tópicos técnicos ou não técnicos, boas práticas, novas ferramentas e metodologias, o Redu Dev-day é o momento certo para espalhar ideias valiosas.
 
 ##Como colaborar?
-Para sugerir um tema, basta adicionar um novo tópico na seção [[Upcoming]]
+Para sugerir um tema, basta adicionar um novo tópico na seção **Upcoming**
 
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
 

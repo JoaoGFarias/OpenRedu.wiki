@@ -10,7 +10,7 @@ Para sugerir um tema, basta adicionar um novo tópico na seção **Upcoming**
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
 
 ##Redu 101 (2 de Outrubro de 2010)
-*por Cassio Melo*
+*por André Diniz*
 
 **Descrição:**
 

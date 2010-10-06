@@ -9,7 +9,7 @@ Para sugerir um tema, basta adicionar um novo tópico na seção **Upcoming**
 
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
 
-##CSS no Redu
+##CSS no Redu (16/10/2010)
 *por Guilherme Cavalcanti*
 
 **Descrição:**
@@ -88,6 +88,7 @@ Descrição:
 Conteúdo
 
 #O que aconteceu?
+Eventos passados do Dev-day.
 ##Redu 101 (2 de Outrubro de 2010)
 *por André Diniz*
 

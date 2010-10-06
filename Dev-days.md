@@ -9,22 +9,6 @@ Para sugerir um tema, basta adicionar um novo tópico na seção **Upcoming**
 
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
 
-##Redu 101 (2 de Outrubro de 2010)
-*por André Diniz*
-
-**Descrição:**
-
-**Conteúdo:**
-
-1. Historico do Redu
-2. Evolucoes nos modelos de negocio
-3. Evolucoes nos requisitos
-4. Evolucoes no design
-5. Estado Atual
-5. Visao Geral dos Competidores
-7. Visao Futura
-8. Despedida de Cássio!
-
 ##CSS no Redu
 *por Guilherme Cavalcanti*
 
@@ -102,3 +86,20 @@ por
 Descrição:
 
 Conteúdo
+
+#O que aconteceu?
+##Redu 101 (2 de Outrubro de 2010)
+*por André Diniz*
+
+**Descrição:**
+
+**Conteúdo:**
+
+1. Historico do Redu
+2. Evolucoes nos modelos de negocio
+3. Evolucoes nos requisitos
+4. Evolucoes no design
+5. Estado Atual
+5. Visao Geral dos Competidores
+7. Visao Futura
+8. Despedida de Cássio!

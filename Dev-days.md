@@ -9,6 +9,9 @@ Para sugerir um tema, basta adicionar um novo tópico na seção **Upcoming**
 
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
 
+##Cognitive Walkthrough *(16/10/2010)*
+*por Alex Sandro*
+
 ##CSS no Redu *(16/10/2010)*
 *por Guilherme Cavalcanti*
 

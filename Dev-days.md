@@ -11,26 +11,32 @@ Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis
 
 ##Dev-day 16/10/2010 
 
-###Cognitive Walkthrough
+###Cognitive Walkthrough - 10:30 a.m
 *por Alex Sandro*
 
-###Redu Flash Forward
+**Descrição:** Cognitive walkthrough involves one or a group of evaluators inspecting a user interface by going through a set of tasks and evaluate its understandability and ease of learning.
+
+###Redu Flash Forward - 13:30 p.m
 *por André Diniz*
+
 **Descrição:**
 
-###Redu Front-end
+###Redu Front-end - 14:30 p.m
 *por Guilherme Cavalcanti*
 
 **Descrição:**
+Aprender CSS/HTML utilizado com caso de estudo a criação da interface de eventos. Passaremos por todo o processo, desde a concepção até a implementação da interface, de acordo com os guidelines [[http://ui-patterns.com/patterns/EventCalendar]].
 
 **Conteúdo:**
 
-1. Camadas do desenvolvimento Client-side
+1. O problema
+2. Elementos da UI
+3. Protótipo
+4. UI finalizada (validação)
+5. Visão geral das camadas client-side
 2. Elementos inline e block
 3. Sistema de Grids (960.gs)
 4. Propriedades mais usadas
-5. Metodologia
-6. Hands on: <funcionalidade do redu>
 
 ##Upcoming
 ###jQuery 101

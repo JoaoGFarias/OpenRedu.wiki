@@ -11,17 +11,17 @@ Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis
 
 ##Dev-day 16/10/2010 
 
-###Cognitive Walkthrough - 10:30 a.m
+###Cognitive Walkthrough - 10:30 a.m.
 *por Alex Sandro*
 
 **Descrição:** Cognitive walkthrough involves one or a group of evaluators inspecting a user interface by going through a set of tasks and evaluate its understandability and ease of learning.
 
-###Redu Flash Forward - 13:30 p.m
+###Redu Flash Forward - 13:30 p.m.
 *por André Diniz*
 
 **Descrição:**
 
-###Redu Front-end - 14:30 p.m
+###Redu Front-end - 14:30 p.m.
 *por Guilherme Cavalcanti*
 
 **Descrição:**

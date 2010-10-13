@@ -9,10 +9,16 @@ Para sugerir um tema, basta adicionar um novo tópico na seção **Upcoming**
 
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
 
-##Cognitive Walkthrough *(16/10/2010)*
+##Dev-day 16/10/2010 
+
+###Cognitive Walkthrough
 *por Alex Sandro*
 
-##CSS no Redu *(16/10/2010)*
+###Redu Flash Forward
+*por André Diniz*
+**Descrição:**
+
+###Redu Front-end
 *por Guilherme Cavalcanti*
 
 **Descrição:**

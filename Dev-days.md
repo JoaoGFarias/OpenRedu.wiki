@@ -20,6 +20,16 @@ Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis
 *por André Diniz*
 
 **Descrição:**
+Entrar em sintonia com os objetivos do Redu. Vamos fazer uma rápida análise do estado atual do Redu e perceber suas necessidades. A parte mais importante é compreender a visão e missão do Redu, tendo como pilar os valores que farão do Redu sustentável.
+
+**Conteúdo**
+
+1. Redu e o Presente
+2. Redu e o Mercado
+3. Oportunidades e Tecnologias
+4. Valores 
+5. Redu e sua Missão
+6. Redu e o Mundo
 
 ###Redu Front-end - 14:30 p.m.
 *por Guilherme Cavalcanti*
@@ -105,7 +115,7 @@ Conteúdo
 #O que aconteceu?
 Eventos passados do Dev-day.
 ##Redu 101 (2 de Outrubro de 2010)
-*por André Diniz*
+*por Cassio Melo*
 
 **Descrição:**
 

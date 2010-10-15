@@ -11,12 +11,10 @@ Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis
 
 ##Dev-day 16/10/2010 
 
-###Cognitive Walkthrough - 10:30 a.m.
-*por Alex Sandro*
+###Acompanhamento GTI - 10:00 a.m.
+**Descrição:** Acompanhamento dos usuários do Redu na turma de especialização do GTI.
 
-**Descrição:** Cognitive walkthrough involves one or a group of evaluators inspecting a user interface by going through a set of tasks and evaluate its understandability and ease of learning.
-
-###Redu Flash Forward - 13:30 p.m.
+###Redu Flash Forward - 11:00 a.m.
 *por André Diniz*
 
 **Descrição:**
@@ -31,7 +29,7 @@ Entrar em sintonia com os objetivos do Redu. Vamos fazer uma rápida análise do
 5. Redu e sua Missão
 6. Redu e o Mundo
 
-###Redu Front-end - 14:30 p.m.
+###Redu Front-end - 14:00 p.m.
 *por Guilherme Cavalcanti*
 
 **Descrição:**

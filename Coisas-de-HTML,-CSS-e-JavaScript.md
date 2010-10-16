@@ -2,7 +2,11 @@ O propósito principal deste documento é mostrar quais são as ferramentas, fra
 
 #Frameworks
 
+##CSS
 O Redu utiliza o sistema de grid para CSS [[960.gs|http://960.gs]]. 
+
+##JavaScript
+O Redu utiliza a biblioteca [[jQuery|http://jquery.com]].
 
 #Ferramentas úteis
 

@@ -17,3 +17,7 @@ Ao escrever HTML/CSS/JS recomenda-se utilizar o firefox com as seguintes ferrame
 3. [[ColorZilla|http://www.colorzilla.com/firefox/]]
 
 #Convenções
+
+#Outros recursos
+
+O material do Dev-day sobre HTML e CSS pode ser baixado a partir de [[http://github.com/guiocavalcanti/dev-day-client-side]]

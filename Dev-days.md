@@ -33,18 +33,15 @@ Entrar em sintonia com os objetivos do Redu. Vamos fazer uma rápida análise do
 *por Guilherme Cavalcanti*
 
 **Descrição:**
-Aprender CSS/HTML utilizado com caso de estudo a criação da interface de eventos. Passaremos por todo o processo, desde a concepção até a implementação da interface, de acordo com os guidelines [[http://ui-patterns.com/patterns/EventCalendar]].
+Aprender propriedades básicas do CSS e como funcionam as camadas client-side.
 
 **Conteúdo:**
 
-1. O problema
-2. Elementos da UI
-3. Protótipo
-4. UI finalizada (validação)
-5. Visão geral das camadas client-side
-2. Elementos inline e block
-3. Sistema de Grids (960.gs)
-4. Propriedades mais usadas
+1. Visão geral das camadas client-side
+2. HTML e semântica
+3. CSS e apresentação
+4. 960.gs
+5. Hands-on: site completo usando o 960.gs
 
 ##Upcoming
 ###jQuery 101

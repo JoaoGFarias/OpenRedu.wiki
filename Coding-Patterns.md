@@ -2,7 +2,7 @@
 
 Como parte da política de gerenciamento de configuração do Redu é necessário seguir as seguintes recomendações durante o desenvolvimento.
 
-##Trailling spaces
+##Trailing spaces
 
 Antes de compartilhar qualquer código através do sistema de gerenciamento de verões é necessário remover todos espaços em branco ao fim das linhas. Tais espaços em branco geram uma série de problemas ao se realizar o diff entre dois arquivos, prejudicando o processo de merge. Para mais informações sobre este problema ver o artigo [1].
 

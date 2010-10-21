@@ -109,3 +109,5 @@ Comentários de mais de uma palavra devem começar com letra maiúscula e utiliz
 #Referências
 
 [1] [[http://stackoverflow.com/questions/1583406/why-does-git-care-about-trailing-whitespace-in-my-files]]
+[[http://www.pathf.com/blogs/ruby-and-rails-style-guide/]]
+[[http://github.com/chneukirchen/styleguide/blob/master/RUBY-STYLE]]

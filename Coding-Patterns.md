@@ -104,13 +104,16 @@ Exemplo de exceção:
 Após uma quebra de linha, a identação deve seguir o nível do parênteses do *statment*, como no exemplo acima.
 
 ##Comentários
+Devem ser utilizados **apenas** para facilitar o entendimento do código, **nunca** para comentar códigos antigos e deixá-los lá.
 Comentários de mais de uma palavra devem começar com letra maiúscula e utilizar pontuação.
 
 ##Snippets Javascript
 Estes devem estar apenas nas *views*, nunca misturados a código HTML ou nos controladores. Será considerado aceitável, caso seja **realmente** necessário a sua presença nos controladores.  
 
 
-No mais, **use o bom senso**.
+
+
+##No mais, **use o bom senso**.
 
 #Referências
 

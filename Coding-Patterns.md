@@ -26,7 +26,7 @@ def method
   a = 1
   b = a * 2
 
-  return "Hello"
+  "Hello"
 end
 
 def say_hello

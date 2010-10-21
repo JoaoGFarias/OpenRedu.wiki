@@ -106,6 +106,12 @@ Após uma quebra de linha, a identação deve seguir o nível do parênteses do 
 ##Comentários
 Comentários de mais de uma palavra devem começar com letra maiúscula e utilizar pontuação.
 
+##Snippets Javascript
+Estes devem estar apenas nas *views*, nunca misturados a código HTML ou nos controladores. Será considerado aceitável, caso seja **realmente** necessário a sua presença nos controladores.  
+
+
+No mais, **use o bom senso**.
+
 #Referências
 
 [1] [[http://stackoverflow.com/questions/1583406/why-does-git-care-about-trailing-whitespace-in-my-files]]

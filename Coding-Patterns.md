@@ -27,7 +27,7 @@ Deve-se utilizar apenas letras minúsculas e underlines: `snake_case`.
 Deve-se utilizar `CamelCase` e manter os acrônimos como: HTTP, RFC, XML com letras maiúsculas.
 
 ###Constantes
-Deve-se utilizar SCREAMING_SNAKE_CASE.
+Deve-se utilizar `SCREAMING_SNAKE_CASE`.
 
 ##Identação do Código
 

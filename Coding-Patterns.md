@@ -72,8 +72,8 @@ Cada linha deve ter no máximo 85 colunas, salvo exceções que esta mofidicaç�
 Exemplo de exceção:
 ```ruby
 @courses = Course.paginate(:conditions => ["public = 1 AND published = 1 AND state LIKE 'waiting'"],
-                                           :include => :owner,
-                                           :page => params[:page])                               
+                           :include => :owner,
+                           :page => params[:page])                               
 ```
 
 Após uma quebra de linha, a identação deve seguir o nível do parênteses do statment, como no exemplo acima.
@@ -81,4 +81,3 @@ Após uma quebra de linha, a identação deve seguir o nível do parênteses do 
 #Referências
 
 [1] [[http://stackoverflow.com/questions/1583406/why-does-git-care-about-trailing-whitespace-in-my-files]]
-[2] [[http://www.pathf.com/blogs/ruby-and-rails-style-guide/]]

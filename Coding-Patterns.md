@@ -19,7 +19,7 @@ Muitos editores já possuem a funcionalidade de mostrar ou remover espaços em b
 ##Formatação
 * Codificação UTF-8;
 * Quebra de linha *Unix-style*;
-* Deve-se utilizar uma linha em branco antes do retorno de um método, salvo a exceção de método que tem apenas uma linha. Também deve-se utilizar entre definições de métodos.
+* Deve-se utilizar uma linha em branco antes do retorno de um método, salvo a exceção de métodos que tenham apenas uma linha. Também deve-se utilizar entre definições de métodos.
 
 ```ruby
 def method

@@ -16,6 +16,25 @@ Muitos editores já possuem a funcionalidade de mostrar ou remover espaços em b
 
 ###Aptana
 
+##Formatação
+* Codificação UTF-8;
+* Quebra de linha *Unix-style*;
+* Deve-se utilizar uma linha em branco antes do retorno de um método, salvo a exceção de método que tem apenas uma linha. Também deve-se utilizar entre definições de métodos.
+
+```ruby
+def method
+  a = 1
+  b = a * 2
+
+  return "Hello"
+end
+
+def say_hello
+  "Hello"
+end
+```
+
+
 ##Convenção de Nomes
 ###Métodos
 Deve-se utilizar apenas letras minúsculas e underlines: `snake_case`.

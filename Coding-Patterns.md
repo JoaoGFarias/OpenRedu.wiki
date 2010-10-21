@@ -80,4 +80,4 @@ Após uma quebra de linha, a identação deve seguir o nível do parênteses do 
 
 #Referências
 
-[1] http://stackoverflow.com/questions/1583406/why-does-git-care-about-trailing-whitespace-in-my-files
+[1] [[http://stackoverflow.com/questions/1583406/why-does-git-care-about-trailing-whitespace-in-my-files]]

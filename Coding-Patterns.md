@@ -108,7 +108,7 @@ Devem ser utilizados **apenas** para facilitar o entendimento do código, **nunc
 Comentários de mais de uma palavra devem começar com letra maiúscula e utilizar pontuação.
 
 ##Snippets Javascript
-Estes devem estar apenas nas *views*, nunca misturados a código HTML ou nos controladores. Será considerado aceitável, caso seja **realmente** necessário a sua presença nos controladores.  
+Estes devem estar apenas nas *views*, nunca misturados a código HTML (na forma `<script type="text/javascript"></script>` ou nos controladores. Será considerado aceitável, caso seja **realmente** necessário a sua presença nos controladores.  
 
 ##Views
 Evitar lógica nas *views*, elas devem ser simples. Para isso deve-se utilizar os *helpers* e os modelos (para filtragem, checagem, etc).

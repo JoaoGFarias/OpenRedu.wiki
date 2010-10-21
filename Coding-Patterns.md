@@ -16,9 +16,67 @@ Muitos editores já possuem a funcionalidade de mostrar ou remover espaços em b
 
 ###Aptana
 
-##Identação do código
+##Convenção de Nomes
+###Métodos
+Deve-se utilizar apenas letras minúsculas e underlines: `snake_case`.
 
-Todo código deve ser corretamente identado.
+* `?`: Utilizada no final do nome do método quando este retornar valores booleanos.
+* `!`: Utilizada no final do nome do método quando este modifica o objeto `self` diretamente. Ao contrário do método sem `!` que apenas deve retornar uma cópia modificada, sem modificar propriamente o `self`. Além disso, o método com `!` deve levantar uma exceção em caso de erro, enquanto que o sem `!` deve apenas retornar `nil` ou `false` em tais ocasiões.
+
+##Identação do Código
+
+Deve se utilizar **dois espaços** e não dois tabs.
+
+###Blocos ERb Ruby
+Deve-se alinhar com o delimitador ERb (%).
+```erb
+  <% if something %>
+    something
+  <% end %>
+```
+
+###Case Statements
+Deve-se alinhar os `when` e `else` no mesmo nível do `case`.
+```ruby
+case thing
+when 1
+  do_one_thing
+when 10
+  do_ten_things
+else
+  do_nothing
+end
+```
+
+Para casos em que os statments são simples, estes podem ficar na mesma linha do `when`.
+```ruby
+case thing
+when 1 then do_one_thing
+when 2 then do_two_things
+end
+```
+
+###Modificadores de Acesso
+Modificadores tais como `public` não definem blocos, portanto não deve haver identação após eles.
+```ruby
+private
+
+def a_private_method
+  do_not_tell
+end
+```
+
+###Quebra de linha
+Cada linha deve ter no máximo 85 colunas, salvo exceções que esta mofidicação traga pioras na legibilidade do código.
+
+Exemplo de exceção:
+```ruby
+@courses = Course.paginate(:conditions => ["public = 1 AND published = 1 AND state LIKE 'waiting'"],
+                                           :include => :owner,
+                                           :page => params[:page])                               
+```
+
+Após uma quebra de linha, a identação deve seguir o nível do parênteses do statment, como no exemplo acima.
 
 #Referências
 

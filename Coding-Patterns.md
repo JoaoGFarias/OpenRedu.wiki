@@ -23,12 +23,18 @@ Deve-se utilizar apenas letras minúsculas e underlines: `snake_case`.
 * `?`: Utilizada no final do nome do método quando este retornar valores booleanos.
 * `!`: Utilizada no final do nome do método quando este modifica o objeto `self` diretamente. Ao contrário do método sem `!` que apenas deve retornar uma cópia modificada, sem modificar propriamente o `self`. Além disso, o método com `!` deve levantar uma exceção em caso de erro, enquanto que o sem `!` deve apenas retornar `nil` ou `false` em tais ocasiões.
 
+###Classes e Módulos
+Deve-se utilizar `CamelCase` e manter os acrônimos como: HTTP, RFC, XML com letras maiúsculas.
+
+###Constantes
+Deve-se utilizar SCREAMING_SNAKE_CASE.
+
 ##Identação do Código
 
 Deve se utilizar **dois espaços** e não dois tabs.
 
 ###Blocos ERb Ruby
-Deve-se alinhar com o delimitador ERb (%).
+Deve-se alinhar com o delimitador ERb `%`. Caso seja utilizado `%=`, deve-se alinhar com o `=`.
 ```erb
   <% if something %>
     something
@@ -48,7 +54,7 @@ else
 end
 ```
 
-Para casos em que os statments são simples, estes podem ficar na mesma linha do `when`.
+Para casos em que os *statments* são simples, estes podem ficar na mesma linha do `when`.
 ```ruby
 case thing
 when 1 then do_one_thing
@@ -76,7 +82,10 @@ Exemplo de exceção:
                            :page => params[:page])                               
 ```
 
-Após uma quebra de linha, a identação deve seguir o nível do parênteses do statment, como no exemplo acima.
+Após uma quebra de linha, a identação deve seguir o nível do parênteses do *statment*, como no exemplo acima.
+
+##Comentários
+Comentários de mais de uma palavra devem começar com letra maiúscula e utilizar pontuação.
 
 #Referências
 

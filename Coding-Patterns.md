@@ -110,7 +110,8 @@ Comentários de mais de uma palavra devem começar com letra maiúscula e utiliz
 ##Snippets Javascript
 Estes devem estar apenas nas *views*, nunca misturados a código HTML ou nos controladores. Será considerado aceitável, caso seja **realmente** necessário a sua presença nos controladores.  
 
-
+##Views
+Evitar lógica nas *views*, elas devem ser simples. Para isso deve-se utilizar os *helpers* e os modelos (para filtragem, checagem, etc).
 
 
 ##No mais, **use o bom senso**.
@@ -122,3 +123,5 @@ Estes devem estar apenas nas *views*, nunca misturados a código HTML ou nos con
 [[http://www.pathf.com/blogs/ruby-and-rails-style-guide/]]
 
 [[http://github.com/chneukirchen/styleguide/blob/master/RUBY-STYLE]]
+
+[[http://adzdavies.blogspot.com/2007/11/rails-coding-standard.html]]

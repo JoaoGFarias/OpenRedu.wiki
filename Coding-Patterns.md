@@ -116,10 +116,11 @@ Estes devem estar apenas nas *views*, nunca misturados a código HTML (na forma 
 
 1. Constantes
 2. Callbacks
-3. Relacionamentos
-4. Named scopes
-5. Acessors
-6. Plugins
+3. Validações
+4. Relacionamentos
+5. Named scopes
+6. Acessors
+7. Plugins
 
 Opcionalmente pode-se dividir cada uma das seções com comentários.
 

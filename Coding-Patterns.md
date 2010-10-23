@@ -110,6 +110,14 @@ Comentários de mais de uma palavra devem começar com letra maiúscula e utiliz
 ##Snippets Javascript
 Estes devem estar apenas nas *views*, nunca misturados a código HTML (na forma `<script type="text/javascript"></script>`) ou nos controladores. Será considerado aceitável, caso seja **realmente** necessário a sua presença nos controladores.  
 
+##Active Record
+###Métodos
+Os métodos devem ser escritos de acordo com a seguinte ordem
+
+1. Estáticos
+2. Normais
+3. Privados/Protected
+
 ##Views
 Evitar lógica nas *views*, elas devem ser simples. Para isso deve-se utilizar os *helpers* e os modelos (para filtragem, checagem, etc).
 

@@ -114,13 +114,15 @@ Estes devem estar apenas nas *views*, nunca misturados a código HTML (na forma 
 
 ###Ordenação do arquivo
 
-1. Constantes
-2. Callbacks
-3. Validações
-4. Relacionamentos
-5. Named scopes
-6. Accessors
-7. Plugins
+1. Requires
+2. Assinatura da classe
+3. Constantes
+4. Callbacks
+5. Validações
+6. Relacionamentos
+7. Named scopes
+8. Accessors
+9. Plugins
 
 Opcionalmente pode-se dividir cada uma das seções com comentários.
 

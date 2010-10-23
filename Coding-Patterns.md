@@ -111,12 +111,25 @@ Comentários de mais de uma palavra devem começar com letra maiúscula e utiliz
 Estes devem estar apenas nas *views*, nunca misturados a código HTML (na forma `<script type="text/javascript"></script>`) ou nos controladores. Será considerado aceitável, caso seja **realmente** necessário a sua presença nos controladores.  
 
 ##Active Record
+
+###Ordenação do arquivo
+
+1. Constantes
+2. Callbacks
+3. Relacionamentos
+4. Named scopes
+5. Acessors
+6. Plugins
+
+Opcionalmente pode-se dividir cada uma das seções com comentários.
+
 ###Métodos
-Os métodos devem ser escritos de acordo com a seguinte ordem
+Os métodos devem ser escritos de acordo com a seguinte ordem:
 
 1. Estáticos
 2. Normais
 3. Privados/Protected
+
 
 ##Views
 Evitar lógica nas *views*, elas devem ser simples. Para isso deve-se utilizar os *helpers* e os modelos (para filtragem, checagem, etc).

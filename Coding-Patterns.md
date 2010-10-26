@@ -118,11 +118,11 @@ Estes devem estar apenas nas *views*, nunca misturados a código HTML (na forma 
 2. Assinatura da classe
 3. Constantes
 4. Callbacks
-5. Validações
-6. Relacionamentos
-7. Named scopes
-8. Accessors
-9. Plugins
+5. Relacionamentos
+6. Named scopes
+7. Accessors
+8. Plugins
+9. Validações
 
 Opcionalmente pode-se dividir cada uma das seções com comentários.
 

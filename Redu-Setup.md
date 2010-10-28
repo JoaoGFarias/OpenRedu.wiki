@@ -82,7 +82,7 @@ $ sudo apt-get install libmysql-ruby libmysqlclient-dev
 ```
 
 ###Instalando RMagick
-Basta executar a linha abaixo:
+Esta é uma interface entre Ruby e bibliotecas de processamento de imagem. Para instalar, basta executar a linha abaixo:
 ```bash
 $ sudo apt-get install libmagick9-dev ruby1.8-dev
 ```
@@ -142,4 +142,4 @@ Finalmente, basta iniciar o servidor! (Não esquecer de iniciar o MySQL antes)
 $ ruby script/server
 ```
 
-#Ruby running, let's code! \o/
+#Redu is running, let's code! \o/

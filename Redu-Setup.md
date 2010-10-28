@@ -130,3 +130,16 @@ Executar a *rake task migrate* para que todas as tabelas sejam criadas.
 $ rake db:migrate
 ```
 
+##Inserindo dados essenciais no BD
+Executar a *rake task all* para que todos os dados necessários sejam inseridos no Banco de Dados.
+```bash
+$ rake bootstrap:all
+```
+
+##Iniciando o servidor
+Finalmente, basta iniciar o servidor! (Não esquecer de iniciar o MySQL antes)
+```bash
+$ ruby script/server
+```
+
+#Ruby running, let's code! \o/

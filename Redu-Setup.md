@@ -106,4 +106,27 @@ Para acessar o cõdigo do Redu no github, é necessário gerar um par de chaves 
 ```bash
 $ ssh-keygen
 ```
-Após isso, o par de chaves se encontrará em: `/home/seu_usuario/.ssh`. Você deve pegar a chave pública `id_rsa.pub` e cadastra-lá como na imagem abaixo:
+Após isso, o par de chaves se encontrará em: `/home/seu_usuario/.ssh`. Você deve pegar a chave pública `id_rsa.pub` e cadastra-lá em **[[Account Settings > SSH Public Keys|https://github.com/account#ssh_bucket]]**.
+
+##Finalmente baixando o código
+Basta executar o comando clone do git:
+```bash
+$ git clone git@github.com:redu/redu.git
+```
+
+#Rodando o Redu
+##Criar arquivo database.yml
+Inicialmente você deve criar uma base de dados para o Redu. Em seguida, escrever o *database.yml*, segundo as configurações do seu Banco de Dados.
+
+##Instalando gems necessários ao Redu
+Como foi dito anteriormente, esta tarefa é feita pelo Gem Bundler. Portanto, basta executar o seguinte comando:
+```bash
+$ bundle install
+```
+
+##Criando as tabelas
+Executar a *rake task migrate* para que todas as tabelas sejam criadas.
+```bash
+$ rake db:migrate
+```
+

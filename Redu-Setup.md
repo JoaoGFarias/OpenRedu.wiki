@@ -99,6 +99,9 @@ Utilizamos o Git como sistema de controle de versão, portanto ele deve ser inst
 $ sudo apt-get install git-core git-svn ssh
 ```
 
+##Mac OS
+##Windows
+
 #Baixando o código do Redu
 
 ##Gerando um par de chaves ssh
@@ -118,7 +121,7 @@ $ git clone git@github.com:redu/redu.git
 ##Criar arquivo database.yml
 Inicialmente você deve criar uma base de dados para o Redu. Em seguida, escrever o *database.yml*, segundo as configurações do seu Banco de Dados.
 
-##Instalando gems necessários ao Redu
+##Instalando Gems necessários ao Redu
 Como foi dito anteriormente, esta tarefa é feita pelo Gem Bundler. Portanto, basta executar o seguinte comando:
 ```bash
 $ bundle install

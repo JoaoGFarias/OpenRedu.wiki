@@ -1,15 +1,26 @@
 Nesta página você encontrará todos os passos necessários para rodar o Redu em sua máquina.
 
+**Roteiro**
+
+1. Instalações do ambiente
+      1. Ubuntu
+      2. Mac OS
+      3. Windows
+2. Baixando o código do Redu
+3. Rodando o Redu
+
 Os requisitos necessários são:
 
 1. Ruby 1.8.7
 2. RubyGems
 3. MySQL
-4. Bundler gem
+4. RMagick
+4. Bundler Gem
 
-#Ubuntu
+#Instalações do ambiente
+##Ubuntu
 
-##Instalando Ruby 1.8.7
+###Instalando Ruby 1.8.7
 
 Pacotes pré-requeridos:
 ```bash
@@ -53,7 +64,7 @@ Deve mostrar:
 Hello
 ```
 
-##Instalando RubyGems
+###Instalando RubyGems
 Pegar a última versão em: [[Rubyforge RubyGems|http://rubyforge.org/frs/?group_id=126]].
 
 ```bash
@@ -62,8 +73,22 @@ $ cd rubygems-x.x.x
 $ sudo ruby setup.rb
 ```
 
-##Instalando MySQL
+###Instalando MySQL
+Basta instalá-lo através do apt-get:
 ```bash
 $ sudo apt-get install mysql-server mysql-client
 $ sudo apt-get install libmysql-ruby libmysqlclient-dev
 ```
+
+###Instalando RMagick
+Basta executar a linha abaixo:
+```bash
+$ sudo apt-get install libmagick9-dev ruby1.8-dev
+```
+
+###Instalando Bundler Gem
+Este Gem é usado, pois através deste dele todos os Gems utilizados no Redu são instalados automaticamente.
+```bash
+$ sudo gem install bundler
+```
+

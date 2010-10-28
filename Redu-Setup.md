@@ -112,7 +112,7 @@ $ ssh-keygen
 Após isso, o par de chaves se encontrará em: `/home/seu_usuario/.ssh`. Você deve pegar a chave pública `id_rsa.pub` e cadastra-lá em **[[Account Settings > SSH Public Keys|https://github.com/account#ssh_bucket]]**.
 
 ##Finalmente baixando o código
-Basta executar o comando clone do git:
+Basta executar o comando *clone* do git:
 ```bash
 $ git clone git@github.com:redu/redu.git
 ```

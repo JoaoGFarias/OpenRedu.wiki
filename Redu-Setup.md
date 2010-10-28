@@ -15,7 +15,8 @@ Os requisitos necessários são:
 2. RubyGems
 3. MySQL
 4. RMagick
-4. Bundler Gem
+5. Bundler Gem
+6. Git e ssh
 
 #Instalações do ambiente
 ##Ubuntu
@@ -92,3 +93,17 @@ Este Gem é usado, pois através deste dele todos os Gems utilizados no Redu sã
 $ sudo gem install bundler
 ```
 
+###Instalando o Git e ssh
+Utilizamos o Git como sistema de controle de versão, portanto ele deve ser instalado. Além disso, é indicado instalar ssh para fazer a comunicação com o [[github.com]], local onde se encontra o código do Redu.
+```bash
+$ sudo apt-get install git-core git-svn ssh
+```
+
+#Baixando o código do Redu
+
+##Gerando um par de chaves ssh
+Para acessar o cõdigo do Redu no github, é necessário gerar um par de chaves ssh e cadastrar a chave pública no github. Para gerar o par de chaves, basta executar o código abaixo:
+```bash
+$ ssh-keygen
+```
+Após isso, o par de chaves se encontrará em: `/home/seu_usuario/.ssh`. Você deve pegar a chave pública `id_rsa.pub` e cadastra-lá como na imagem abaixo:

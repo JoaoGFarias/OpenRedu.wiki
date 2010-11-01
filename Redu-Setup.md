@@ -101,6 +101,36 @@ $ sudo apt-get install git-core git-svn ssh
 
 ##Mac OS
 ##Windows
+Descrevendo rapidamente a instalação no windows.
+
+### Ruby 1.87
+Para o instalar o ruby na versão certa, é muito simples. Pelo site do RubyInstaller, http://rubyinstaller.org/downloads/, você pode pegar a versão desejada, no nosso caso a Ruby 1,87.
+A instalação é muito simples, na base do next -> next.
+
+## Kit de Desenvolvimento
+
+###Instalando RubyGems
+Acho que já está incluso no Ruby 1.87, depois de instalar o ruby é sempre bom abrir o terminal de ruby e atualizar o gems.
+```bash
+gem update
+```
+###Instalando MySQL
+No site do mysql você encontra um versão cliente para download. A instalação também é na base do next -> next.
+
+###Instalando RMagick
+Essa parte é tensa!
+Vá nesse site, http://rmagick.rubyforge.org/install-faq.html#win, leia e baixe os arquivos que estão na pergunta:
+How do I install RMagick on Microsoft Windows?
+
+No arquivo zip, você tera que instalar o ImageMagick(next->next) e depois no README haverá a explicação.
+
+Teste o Rmagick, se não funcionar faça o seguinte:
+
+###Instalando Bundler Gem
+Este Gem é usado, pois através deste dele todos os Gems utilizados no Redu são instalados automaticamente. É a mesma coisa do Ubuntu.
+```bash
+$ sudo gem install bundler
+```
 
 #Baixando o código do Redu
 
@@ -126,6 +156,11 @@ Como foi dito anteriormente, esta tarefa é feita pelo Gem Bundler. Portanto, ba
 ```bash
 $ bundle install
 ```
+Se você estiver usando o windows, e o RMagick não estiver funcionando. Faça o seguinte:
+1. copie o arquivo rmagick-2.12.0-x86-mswin32.gem (baixado de http://rubyforge.org/projects/rmagick/) para a pasta c:\Ruby187\lib\ruby\gems\1.8\cache\ e renomei-o para rmagick-2.12.0.gem (sem "-x86-mswin32")
+2. Copie c:\Ruby187\lib\ruby\gems\1.8\gems\rmagick-2.12.0-x86-mswin32\ para c:\Ruby187\lib\ruby\gems\1.8\gems\rmagick-2.12.0\
+3. Copie c:\Ruby187\lib\ruby\gems\1.8\specifications\rmagick-2.12.0-x86-mswin32.gemspec para c:\Ruby187\lib\ruby\gems\1.8\specifications\rmagick-2.12.0.gemspec
+4. E edite o arquivo rmagick-2.12.0.gemspec e remova a linha "s.platform = %q{mswin32}"
 
 ##Criando as tabelas
 Executar a *rake task migrate* para que todas as tabelas sejam criadas.

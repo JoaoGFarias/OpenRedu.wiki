@@ -107,7 +107,8 @@ Descrevendo rapidamente a instalação no windows.
 Para o instalar o ruby na versão certa, é muito simples. Pelo site do RubyInstaller, http://rubyinstaller.org/downloads/, você pode pegar a versão desejada, no nosso caso a Ruby 1,87.
 A instalação é muito simples, na base do next -> next.
 
-## Kit de Desenvolvimento
+### Kit de Desenvolvimento
+No site, http://rubyinstaller.org/downloads/, baixe o Development Kit.
 
 ###Instalando RubyGems
 Acho que já está incluso no Ruby 1.87, depois de instalar o ruby é sempre bom abrir o terminal de ruby e atualizar o gems.
@@ -156,11 +157,13 @@ Como foi dito anteriormente, esta tarefa é feita pelo Gem Bundler. Portanto, ba
 ```bash
 $ bundle install
 ```
-Se você estiver usando o windows, e o RMagick não estiver funcionando. Faça o seguinte:
-1. copie o arquivo rmagick-2.12.0-x86-mswin32.gem (baixado de http://rubyforge.org/projects/rmagick/) para a pasta c:\Ruby187\lib\ruby\gems\1.8\cache\ e renomei-o para rmagick-2.12.0.gem (sem "-x86-mswin32")
+ Se você estiver usando o windows, e o RMagick não estiver funcionando. Faça o seguinte:
+1. Copie o arquivo rmagick-2.12.0-x86-mswin32.gem (baixado de http://rubyforge.org/projects/rmagick/) para a pasta c:\Ruby187\lib\ruby\gems\1.8\cache\ e renomei-o para rmagick-2.12.0.gem (sem "-x86-mswin32")
 2. Copie c:\Ruby187\lib\ruby\gems\1.8\gems\rmagick-2.12.0-x86-mswin32\ para c:\Ruby187\lib\ruby\gems\1.8\gems\rmagick-2.12.0\
-3. Copie c:\Ruby187\lib\ruby\gems\1.8\specifications\rmagick-2.12.0-x86-mswin32.gemspec para c:\Ruby187\lib\ruby\gems\1.8\specifications\rmagick-2.12.0.gemspec
+3. Copie c:\Ruby187\lib\ruby\gems\1.8\specifications\rmagick-2.12.0-x86-mswin32.gemspec para c:\Ruby187\lib\ruby\gems\1.8\specifications\rmagick-12.0.gemspec
 4. E edite o arquivo rmagick-2.12.0.gemspec e remova a linha "s.platform = %q{mswin32}"
+
+
 
 ##Criando as tabelas
 Executar a *rake task migrate* para que todas as tabelas sejam criadas.

@@ -114,8 +114,8 @@ Estes devem estar apenas nas *views*, nunca misturados a código HTML (na forma 
 
 ###Ordenação do arquivo
 
-1. Requires
-2. Assinatura da classe
+1. Assinatura da classe
+2. Requires e includes
 3. Constantes
 4. Callbacks
 5. Relacionamentos

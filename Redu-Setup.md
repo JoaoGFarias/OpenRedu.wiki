@@ -119,19 +119,22 @@ gem update
 No site do mysql você encontra um versão cliente para download. A instalação também é na base do next -> next.
 
 ###Instalando RMagick
-Essa parte é tensa!
-Vá nesse site, http://rmagick.rubyforge.org/install-faq.html#win, leia e baixe os arquivos que estão na pergunta:
-How do I install RMagick on Microsoft Windows?
+Vá nesse site http://rubyforge.org/projects/rmagick/ e baixe rmagick-win32 . Esse arquivo contem o ImageMagick e o RMagick compativel.
+
+Atencao: voce deve instalar o ImageMagick e o gem RMagick A PARTIR DO zip que voce acabou de baixar acima, isso mantem a compatibilidade entre eles.
 
 No arquivo zip, você tera que instalar o ImageMagick(next->next) e depois no README haverá a explicação.
 
-Teste o Rmagick, se não funcionar faça o seguinte:
+O passo seguinte eh instalar a gem RMagick correspondente a versao do ImageMagick. Essa gem esta localizada no diretorio raiz do zip. Va no console, no path raiz onde voce extraiu o zip e digite: gem install rmagick --local . Isso devera instalar o gem.
+
 
 ###Instalando Bundler Gem
 Este Gem é usado, pois através deste dele todos os Gems utilizados no Redu são instalados automaticamente. É a mesma coisa do Ubuntu.
 ```bash
 $ sudo gem install bundler
 ```
+
+Caso de algum problema relacionado ao Rmagick nesse passo, abra o arquivo Gemfile na raiz do projeto Redu e mude 'rmagick 2.12.2' para a versao que voce acabou de instalar acima (tipicamente '2.12.0') salve o arquivo e execute novamente o bundler (bundle install)
 
 #Baixando o código do Redu
 

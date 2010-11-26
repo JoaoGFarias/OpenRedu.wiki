@@ -116,7 +116,7 @@ Acho que já está incluso no Ruby 1.87, depois de instalar o ruby é sempre bom
 gem update
 ```
 ###Instalando MySQL
-No site do mysql você encontra um versão cliente para download. E' FORTEMENTE RECOMENDAVEL que voce instale uma versao Mysql community server 5.0.x e NAO a mais recente (5.1.x) 
+No site do mysql você encontra um versão cliente para download. E' FORTEMENTE RECOMENDAVEL que voce instale uma versao Mysql community server 5.0.x e NAO a mais recente (5.1.x) . Versoes antigas podem ser encontradas em: http://olex.openlogic.com/packages/mysql/5.0.83
 
 ###Instalando RMagick
 Vá nesse site http://rubyforge.org/projects/rmagick/ e baixe rmagick-win32 . Esse arquivo contem o ImageMagick e o RMagick compativel.

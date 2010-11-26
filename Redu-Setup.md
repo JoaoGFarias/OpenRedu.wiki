@@ -167,7 +167,11 @@ $ bundle install
 3. Copie c:\Ruby187\lib\ruby\gems\1.8\specifications\rmagick-2.12.0-x86-mswin32.gemspec para c:\Ruby187\lib\ruby\gems\1.8\specifications\rmagick-12.0.gemspec
 4. E edite o arquivo rmagick-2.12.0.gemspec e remova a linha "s.platform = %q{mswin32}"
 
+Se o MYSQL nao estiver funcionando devido ao erro
+“!!! The bundled mysql.rb driver has been removed from Rails 2.2. Please install the mysql gem and try again: gem install mysql."
 
+siga essas instrucoes:
+http://www.ninjacoding.net/archive/2010/01/11/the-bundled-mysql.rb-driver-has-been-removed-from-rails.aspx
 
 ##Criando as tabelas
 Executar a *rake task migrate* para que todas as tabelas sejam criadas.

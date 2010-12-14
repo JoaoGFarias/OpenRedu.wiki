@@ -1,6 +1,11 @@
 #Sobre
 O objetivo deste documento é descrever o processo de deployment do Redu.
 
+##Dependências
+* Gem ey
+* Acesso ao painel administrativo do engineyard
+* Acesso as configurações do DNS do Redu
+
 #O Processo
 
 1. Criar uma nova Aplicação

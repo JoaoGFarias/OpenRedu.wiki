@@ -1,3 +1,7 @@
+#Sobre
+O objetivo deste documento é descrever o processo de deployment do Redu.
+
+#O Processo
 
 1. Criar uma nova Aplicação
 2. Criar um novo Environment

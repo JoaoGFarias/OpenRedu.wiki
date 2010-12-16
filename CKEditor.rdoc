@@ -1,4 +1,5 @@
-Foi utilizado o plugin **rails-ckeditor** do **galetahub**. Abaixo segue o README do mesmo:
+Foi utilizado o plugin **rails-ckeditor** do **galetahub**. 
+Abaixo segue o README do mesmo:
 
 
 =Rails CKEditor integration plugin with SWFUpload support

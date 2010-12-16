@@ -1,4 +1,4 @@
-Foi utilizado o plugin [[*rails-ckeditor* | https://github.com/galetahub/rails-ckeditor]] do *galetahub*. 
+Foi utilizado o plugin [[rails-ckeditor | https://github.com/galetahub/rails-ckeditor]] do *galetahub*. 
 Abaixo segue o README do mesmo:
 
 

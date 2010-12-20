@@ -100,7 +100,7 @@ $ sudo apt-get install git-core git-svn ssh
 ```
 
 ##Mac OS
-Um bom passo a passo sobre o steup das ferramentas mais problematica (i.e. RMagick, ruby, mysql e rubygems) pode ser encontrado em: [[aqui |  http://blog.evanweaver.com/2006/06/26/building-ruby-rails-lighttpd-mysql-and-postgres-on-os-x-tiger/]]
+Um bom passo a passo sobre o steup das ferramentas mais problematica (i.e. RMagick, ruby, mysql e rubygems) pode ser encontrado [[aqui |  http://blog.evanweaver.com/2006/06/26/building-ruby-rails-lighttpd-mysql-and-postgres-on-os-x-tiger/]]
 
 ##Windows
 Descrevendo rapidamente a instalação no windows.

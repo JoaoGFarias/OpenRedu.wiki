@@ -61,4 +61,13 @@ Um exemplo de Lazy HighChart pode ser visto abaixo:
                :data => statuses)
    end
 ```
+
+Para exibir o gráfico na view é necessário incluir a biblioteca JS do HighCharts e renderizar o JavaScript gerado através do helper ```<%= high_chart() %>```. Por exemplo:
+
+```rhtml
+<%= javascript_include_tag "highcharts" %>
+  <div class="panel squeeze">
+    <%= high_chart("post-x-spaces", @h)  %>
+  </div>
+```
 Mais informações podem ser encontradas na [[wiki|https://github.com/michelson/lazy_high_charts/wiki]] do Lazy HighCharts

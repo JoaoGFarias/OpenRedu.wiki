@@ -10,7 +10,7 @@ Para que o WillPaginate seja renderizado de uma forma diferente (no formato de E
 class EndlessRenderer < WillPaginate::LinkRenderer
   def to_html
     if @options[:class].eql? "pagination"
-      @options[:class] = "endless"
+      @options[:class] = "endless" # Por default, o atributo class do html do endless será "endless".
     end
 
     unless @collection.next_page.nil?

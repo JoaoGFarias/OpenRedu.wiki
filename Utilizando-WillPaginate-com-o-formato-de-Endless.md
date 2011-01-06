@@ -45,7 +45,7 @@ will_paginate @events, :renderer => EndlessRenderer
 
 Código HTML gerado pelo código Ruby acima:
 ```html
-<div class="endless"><!-- Se nenhuma classe for indicada, "endless" será utilizada -->
+<div class="endless"><!-- Se nenhuma classe for especificada, "endless" será a classe desta div -->
     <a onclick="jQuery.ajax({beforeSend:function(request){$('.endless').html('<img alt='Spinner'
     src='/images/spinner.gif?1287775413' />');}, dataType:'script', type:'get',
     url:'/espacos/1-banco-de-dados-avancados/events?page=2'}); return false;" href="#">mais</a>

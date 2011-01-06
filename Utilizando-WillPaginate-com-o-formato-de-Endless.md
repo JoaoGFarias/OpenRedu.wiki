@@ -34,6 +34,7 @@ O Renderer default do WillPaginate utilizado no Redu é o PaginationListLinkRend
 ```ruby
 WillPaginate::ViewHelpers.pagination_options[:renderer] = 'PaginationListLinkRenderer'
 ```
+Deste modo, o WillPaginate, por default, é renderizado no formato de links de paginação.
 
 ##Indicando o renderer
 Quando for necessário utilizar o WillPaginate no formato de Endless, deve-se indicar o renderer alternativo a ser utilizado:

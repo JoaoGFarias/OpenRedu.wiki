@@ -10,7 +10,7 @@ Para que o WillPaginate seja renderizado de uma forma diferente (no formato de E
 class EndlessRenderer < WillPaginate::LinkRenderer
   def to_html
     if @options[:class].eql? "pagination"
-      @options[:class] = "endless" # Por default, o atributo class do html do endless será "endless".
+      @options[:class] = "endless" # Por default, o atributo class do elemento HTML do endless será "endless".
     end
 
     unless @collection.next_page.nil?
@@ -42,6 +42,16 @@ Quando for necessário utilizar o WillPaginate no formato de Endless, deve-se in
 ```ruby
 will_paginate @events, :renderer => EndlessRenderer
 ```
+
+Código HTML gerado pelo código Ruby acima:
+```html
+<div class="endless"><!-- Se nenhuma classe for indicada, "endless" será utilizada -->
+    <a onclick="jQuery.ajax({beforeSend:function(request){$('.endless').html('<img alt='Spinner'
+    src='/images/spinner.gif?1287775413' />');}, dataType:'script', type:'get',
+    url:'/espacos/1-banco-de-dados-avancados/events?page=2'}); return false;" href="#">mais</a>
+</div>
+```
+
 ##Definindo o rjs
 Deve-se definir um rjs como resposta à requisição AJAX, o qual é responsável pelas seguintes ações:
 

@@ -1,9 +1,9 @@
 ```ruby
 context "Testando ActionMailer" do
     before do
-      ActionMailer::Base.delivery_method = :test
-      ActionMailer::Base.perform_deliveries = true
-      ActionMailer::Base.deliveries = []
+      UserNotifier.delivery_method = :test
+      UserNotifier.perform_deliveries = true
+      UserNotifier.deliveries = []
     end
 
     it "sends a e-mail" do

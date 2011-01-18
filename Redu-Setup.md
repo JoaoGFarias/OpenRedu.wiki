@@ -111,7 +111,7 @@ brew update
 brew install ghostscript
 ```
 
-Caso este procedimento falhe, é possível baixar o binário da versão 8.7 para o MacOSX [[aqui|http://ghostscript.googlecode.com/files/ghostscript-8.71-macosx.tar.gz]] e instalar da seguinte fórmula:
+Caso este procedimento falhe, é possível baixar o binário da versão 8.7 para o MacOSX [[aqui|http://ghostscript.googlecode.com/files/ghostscript-8.71-macosx.tar.gz]] e instalar da seguinte forma:
 
 ```bash
 tar xzvf ghostscript-8.71-macosx.tar.gz]

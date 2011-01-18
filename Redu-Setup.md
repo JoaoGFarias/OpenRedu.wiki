@@ -110,6 +110,7 @@ A instalação pode ser feita via [[homebrew|https://github.com/mxcl/homebrew/]]
 brew update
 brew install ghostscript
 ```
+
 Caso este procedimento falhe, é possível baixar o binário da versão 8.7 para o MacOSX [[aqui|http://ghostscript.googlecode.com/files/ghostscript-8.71-macosx.tar.gz]] e instalar da seguinte fórmula:
 
 ```bash
@@ -117,6 +118,7 @@ tar xzvf ghostscript-8.71-macosx.tar.gz]
 cd ghostscript-8.71-macosx
 sudo mv gs-8.71-macosx /usr/local/bin/gs
 ```
+
 Para realizar este procedimento certifique-se que não há outra versão do Ghostscript instalada.
 
 

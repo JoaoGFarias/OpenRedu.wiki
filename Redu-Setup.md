@@ -102,6 +102,28 @@ $ sudo apt-get install git-core git-svn ssh
 ##Mac OS
 Um bom passo a passo sobre o steup das ferramentas mais problematicas (i.e. RMagick, ruby, mysql e rubygems) pode ser encontrado [[aqui |  http://blog.evanweaver.com/2006/06/26/building-ruby-rails-lighttpd-mysql-and-postgres-on-os-x-tiger/]]
 
+###Problemas com o Ghostscript no Mac
+Se você estiver tendo erros de validação como abaixo em modelos que utilizam o Paperclip, uma possível solução é instalar o Ghostscript.
+
+A instalação pode ser feita via [[homebrew|https://github.com/mxcl/homebrew/]]:
+```bash
+brew update
+brew install ghostscript
+```
+Caso este procedimento falhe, é possível baixar o binário da versão 8.7 para o MacOSX [[aqui|http://ghostscript.googlecode.com/files/ghostscript-8.71-macosx.tar.gz]] e instalar da seguinte fórmula:
+
+```bash
+tar xzvf ghostscript-8.71-macosx.tar.gz]
+cd ghostscript-8.71-macosx
+sudo mv gs-8.71-macosx /usr/local/bin/gs
+```
+Para realizar este procedimento certifique-se que não há outra versão do Ghostscript instalada.
+
+
+
+
+
+
 ##Windows
 Descrevendo rapidamente a instalação no windows.
 

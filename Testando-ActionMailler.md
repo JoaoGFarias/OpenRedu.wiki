@@ -8,7 +8,7 @@ context "Testando ActionMailer" do
 
     it "sends a e-mail" do
         mail = subject.delivery_something
-        ActionMailer::Base.deliveries.size.should == 1
+        UserNotifier.deliveries.size.should == 1
         mail.body.should =~ /name/ 
     end
 end

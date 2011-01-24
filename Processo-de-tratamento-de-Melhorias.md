@@ -1,3 +1,5 @@
+_The principal initial benefit was that we established a formal mechanism for collecting and evaluating the requests for new improvements._
+
 # Coleta de melhorias
 * As melhorias não serão feitas na própria Sprint.
 * As melhorias estão associadas a uma nova história, se o esforço da melhoria for 5 ou mais. Caso contrário, vai se associar a melhoria geral.

@@ -1,3 +1,5 @@
+_Our highest priority is to satisfy the customer through early and continuous delivery of valuable software._
+
 ## Cerimônias e seus Participantes
 * Retrospective, Review, Daily Scrum, Sprint Planning I: André, Guila, Sérgio, Tiago e Juliana
 * Sprint Planning II Parte I: André, Guila, Tiago e Juliana (desenvolvimento)

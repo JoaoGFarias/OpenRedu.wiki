@@ -99,6 +99,8 @@ Utilizamos o Git como sistema de controle de versão, portanto ele deve ser inst
 $ sudo apt-get install git-core git-svn ssh
 ```
 
+### Outras referências
+Existe também um "one command installer" para Unbuto, o [[RailsReady|http://thechangelog.com/post/2857400260/railsready-setup-script-to-get-ruby-and-rails-running?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+RubyInside+(Ruby+Inside)#content]]
 ##Mac OS
 Um bom passo a passo sobre o steup das ferramentas mais problematicas (i.e. RMagick, ruby, mysql e rubygems) pode ser encontrado [[aqui |  http://blog.evanweaver.com/2006/06/26/building-ruby-rails-lighttpd-mysql-and-postgres-on-os-x-tiger/]]
 

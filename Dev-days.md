@@ -8,6 +8,23 @@ Qualquer pessoa disposta a contagiar os demais membros da equipe com uma boa ide
 Para sugerir um tema, basta adicionar um novo tópico na seção **Upcoming**
 
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
+##Dev-day 24/02/2011
+###Internacionalização
+*por Tiago Ferreira*
+**Descrição:**
+
+###jQuery 101
+*por Guilherme Cavalcanti* 
+
+Descrição: Conceitos básicos de JavaScript e jQuery.
+
+Conteúdo:
+
+1. JavaScript
+2. O bom, o ruim e o feio
+2. DOM
+3. Manipulação do DOM
+4. Eventos
 
 ##Dev-day 16/10/2010 
 

@@ -13,7 +13,7 @@ Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis
 *por Tiago Ferreira*
 
 **Descrição:**
-Padrões indicados pelo rails guide na elaboração dos arquivos de internacionalização. 
+Padrões indicados pelo Rails Guides na elaboração dos arquivos de internacionalização. 
 
 ###jQuery 101
 *por Guilherme Cavalcanti* 

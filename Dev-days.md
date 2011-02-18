@@ -11,9 +11,6 @@ Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis
 
 ##Dev-day 16/10/2010 
 
-###Acompanhamento GTI - 10:00 a.m.
-**Descrição:** Acompanhamento dos usuários do Redu na turma de especialização do GTI.
-
 ###Redu Flash Forward - 11:00 a.m.
 *por André Diniz*
 

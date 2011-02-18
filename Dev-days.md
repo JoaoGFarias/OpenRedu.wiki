@@ -9,24 +9,21 @@ Para sugerir um tema, basta adicionar um novo tópico na seção **Upcoming**
 
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
 ##Dev-day 24/02/2011
+
 ###Internacionalização
 *por Tiago Ferreira*
 
 **Descrição:**
 Padrões indicados pelo Rails Guides na elaboração dos arquivos de internacionalização. 
 
-###jQuery 101
-*por Guilherme Cavalcanti* 
+###HTTP 101
+**Descrição:**
+Como funciona o ciclo requisição-respostas do HTTP.
 
-Descrição: Conceitos básicos de JavaScript e jQuery.
-
-Conteúdo:
-
-1. JavaScript
-2. O bom, o ruim e o feio
-2. DOM
-3. Manipulação do DOM
-4. Eventos
+1. Premissas
+2. Verbos
+3. Idempotência
+4. Como funciona com Rails
 
 ##Dev-day 16/10/2010 
 
@@ -60,6 +57,19 @@ Aprender propriedades básicas do CSS e como funcionam as camadas client-side.
 5. Hands-on: site completo usando o 960.gs
 
 ##Upcoming
+###jQuery 101
+*por Guilherme Cavalcanti* 
+
+Descrição: Conceitos básicos de JavaScript e jQuery.
+
+Conteúdo:
+
+1. JavaScript
+2. O bom, o ruim e o feio
+2. DOM
+3. Manipulação do DOM
+4. Eventos
+
 ###jQuery 101
 *por Guilherme Cavalcanti* 
 

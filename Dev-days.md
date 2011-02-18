@@ -11,6 +11,7 @@ Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis
 ##Dev-day 24/02/2011
 ###Internacionalização
 *por Tiago Ferreira*
+
 **Descrição:**
 
 ###jQuery 101

@@ -1,5 +1,5 @@
 ## O que são *abas fake*
-*Abas fake* representa um elemento de interface conhecido como aba, no qual o conteúdo de cada aba é exibido numa página separada, sem uso de requisições assíncronas.
+*Aba fake* representa um elemento de interface conhecido como aba, no qual o conteúdo de cada aba é exibido numa página separada, sem uso de requisições assíncronas.
 
 ## Helper
 Para criar a marcação das *abas fake*, basta utilizar o helper ``fake_tabs``. Tal método recebe N listas e um bloco como argumento. Os elementos de cada lista são os mesmos argumentos passados para o helper ``link_to`` e serão responsáveis pela criação dos links da aba.

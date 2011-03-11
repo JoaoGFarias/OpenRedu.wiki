@@ -46,7 +46,7 @@ Cerimônias e Time-box:
 * Review -> 30 minutos
 * Sprint Planning Break - 5 minutos
 * Sprint Planning I - 2 horas
-* Sprint Planning II - 3 horas
+* Sprint Planning II - 2 horas
 
 ## Estimativas
 As estimativas serão realizadas no _feeling_. Nesse momento, as histórias não devem ser discutidas tecnicamente.

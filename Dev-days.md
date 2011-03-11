@@ -10,18 +10,6 @@ Para sugerir um tema, basta adicionar um novo tópico na seção **Upcoming**
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
 
 ##Upcoming
-###jQuery 101
-*por Guilherme Cavalcanti* 
-
-Descrição: Conceitos básicos de JavaScript e jQuery.
-
-Conteúdo:
-
-1. JavaScript
-2. O bom, o ruim e o feio
-2. DOM
-3. Manipulação do DOM
-4. Eventos
 
 ###jQuery 101
 *por Guilherme Cavalcanti* 

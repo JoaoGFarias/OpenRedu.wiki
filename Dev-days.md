@@ -68,7 +68,8 @@ Conteúdo:
 
 ###Rspec 3
 ###Mocks e Stubs
-
+###jQuery Avançados
+###JavaScript Básico
 ###HTML 5
 
 por

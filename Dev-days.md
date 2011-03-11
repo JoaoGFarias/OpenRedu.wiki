@@ -8,53 +8,6 @@ Qualquer pessoa disposta a contagiar os demais membros da equipe com uma boa ide
 Para sugerir um tema, basta adicionar um novo tópico na seção **Upcoming**
 
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
-##Dev-day 11/03/2011
-
-###Internacionalização
-*por Tiago Ferreira*
-
-**Descrição:**
-Padrões indicados pelo Rails Guides na elaboração dos arquivos de internacionalização. 
-
-###HTTP 101
-**Descrição:**
-Como funciona o ciclo requisição-respostas do HTTP.
-
-1. Premissas
-2. Verbos
-3. Idempotência
-4. Como funciona com Rails
-
-##Dev-day 16/10/2010 
-
-###Redu Flash Forward - 11:00 a.m.
-*por André Diniz*
-
-**Descrição:**
-Entrar em sintonia com os objetivos do Redu. Vamos fazer uma rápida análise do estado atual do Redu e perceber suas necessidades. A parte mais importante é compreender a visão e missão do Redu, tendo como pilar os valores que farão do Redu sustentável.
-
-**Conteúdo**
-
-1. Redu e o Presente
-2. Redu e o Mercado
-3. Oportunidades e Tecnologias
-4. Valores 
-5. Redu e sua Missão
-6. Redu e o Mundo
-
-###Redu Front-end - 14:00 p.m.
-*por Guilherme Cavalcanti*
-
-**Descrição:**
-Aprender propriedades básicas do CSS e como funcionam as camadas client-side.
-
-**Conteúdo:**
-
-1. Visão geral das camadas client-side
-2. HTML e semântica
-3. CSS e apresentação
-4. 960.gs
-5. Hands-on: site completo usando o 960.gs
 
 ##Upcoming
 ###jQuery 101
@@ -137,6 +90,54 @@ Descrição:
 Conteúdo
 
 #O que aconteceu?
+##Dev-day 11/03/2011
+
+###Internacionalização
+*por Tiago Ferreira*
+
+**Descrição:**
+Padrões indicados pelo Rails Guides na elaboração dos arquivos de internacionalização. 
+
+###HTTP 101
+**Descrição:**
+Como funciona o ciclo requisição-respostas do HTTP.
+
+1. Premissas
+2. Verbos
+3. Idempotência
+4. Como funciona com Rails
+
+##Dev-day 16/10/2010 
+
+###Redu Flash Forward - 11:00 a.m.
+*por André Diniz*
+
+**Descrição:**
+Entrar em sintonia com os objetivos do Redu. Vamos fazer uma rápida análise do estado atual do Redu e perceber suas necessidades. A parte mais importante é compreender a visão e missão do Redu, tendo como pilar os valores que farão do Redu sustentável.
+
+**Conteúdo**
+
+1. Redu e o Presente
+2. Redu e o Mercado
+3. Oportunidades e Tecnologias
+4. Valores 
+5. Redu e sua Missão
+6. Redu e o Mundo
+
+###Redu Front-end - 14:00 p.m.
+*por Guilherme Cavalcanti*
+
+**Descrição:**
+Aprender propriedades básicas do CSS e como funcionam as camadas client-side.
+
+**Conteúdo:**
+
+1. Visão geral das camadas client-side
+2. HTML e semântica
+3. CSS e apresentação
+4. 960.gs
+5. Hands-on: site completo usando o 960.gs
+
 Eventos passados do Dev-day.
 ##Redu 101 (2 de Outrubro de 2010)
 *por Cassio Melo*

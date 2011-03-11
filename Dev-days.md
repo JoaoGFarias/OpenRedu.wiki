@@ -8,7 +8,7 @@ Qualquer pessoa disposta a contagiar os demais membros da equipe com uma boa ide
 Para sugerir um tema, basta adicionar um novo tópico na seção **Upcoming**
 
 Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis em breve.
-##Dev-day 24/02/2011
+##Dev-day 11/03/2011
 
 ###Internacionalização
 *por Tiago Ferreira*

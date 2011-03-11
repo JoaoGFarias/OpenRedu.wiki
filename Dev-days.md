@@ -125,6 +125,9 @@ Descrição:
 
 Conteúdo:
 
+###Rspec 3
+###Mocks e Stubs
+
 ###HTML 5
 
 por

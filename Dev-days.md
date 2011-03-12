@@ -71,6 +71,14 @@ Conteúdo:
 ###jQuery Avançados
 ###JavaScript Básico
 ###HTML 5
+###AJAX
+###JavaScript Widgets
+###CoffeeScript
+###Highcharts with Rails
+###Code metrics
+###API
+###Debugger
+
 
 por
 

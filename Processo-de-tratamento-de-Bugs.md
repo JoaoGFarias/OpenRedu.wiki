@@ -12,7 +12,7 @@ Este documento descreve uma metodologia bem simples para tratar os bugs que surg
 * **Baixa prioridade**: São tarefas que estão registradas, mas não devem ser solucionadas no momento por diversos motivos. 
 
 Para referenciar um bug no Issues do github, basta utilizar a nomenclatura **#número-do-bug** (#9).
-Ao finalizar a resolução de um bug, no commit deve-se utilizar a nomenclatura **Closes #1**. Deste modo, o commit fechará o bug e criará uma ligação entre eles.
+Ao finalizar a resolução de um bug, no commit deve-se utilizar a nomenclatura **Closes #1**. Deste modo, o commit fechará o bug e criará uma ligação entre eles. Exemplo: git commit -m "Inserção do link de 'Abandonar curso' no header de Course. Closes #208"
 
 ## Exemplo
 Por exemplo, tem um bug no filtro "ordem" na listagem de spaces, só que essa parte está sendo reformulada e assim talvez não faça sentido para space. 

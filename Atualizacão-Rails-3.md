@@ -31,12 +31,13 @@ verificar problemas com rspec:
 
 ### Referências:
 
-Ppt : [[http://wenku.baidu.com/view/377148946bec0975f465e230.html]] 
-Release notes : [[http://edgeguides.rubyonrails.org/3_0_release_notes.html]]
-Railscasts : [[http://railscasts.com/episodes/225-upgrading-to-rails-3-part-1]]
+* Ppt : [[http://wenku.baidu.com/view/377148946bec0975f465e230.html]] 
+* Release notes : [[http://edgeguides.rubyonrails.org/3_0_release_notes.html]]
+* Railscasts : [[http://railscasts.com/episodes/225-upgrading-to-rails-3-part-1]]
 
-comando para verificar: sudo rake rails:upgrade:check
-só lembrando nova sintaxe para inicia o server: sudo rails s
+comando para verificar: **sudo rake rails:upgrade:check**
+
+só lembrando nova sintaxe para inicia o server: **sudo rails s**
 
 ## LOG DE ALTERACOES (branch Rails 3)
 
@@ -67,7 +68,7 @@ só lembrando nova sintaxe para inicia o server: sudo rails s
 * ajaxfull-rating  (substituido por gem p Rails 3)
 * acts_as_state_machine (descontinuado, foi necessario migrar para o pluginaweek-state_machine)
 
-### Código:
+### Código (ao menos 80% das modificacoes):
 
 adicionado rails.js do gem rails_ujs (adapter oficial para jQuery) para fazer o bind das funcoes ajax de rails com jquery + unobstrusive.  <%= csrf_meta_tag %> no header para csrf protection.
 

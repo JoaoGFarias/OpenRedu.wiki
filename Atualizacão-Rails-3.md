@@ -26,6 +26,7 @@ problema render 2 vezes (yeld aninhado): @content_for_layout foi removido em Rai
 acts_as_state_machine precisa ser atualizado (idea: usar pluginaweek-state_machine) métodos que usam a maquina de estados estao bugando.
 
 verificar problemas com rspec:
+
 * Template Missing: verificar o caminho completo (tipo "environments/new/new" ao inves de "new/new")
 * Métodos que enviam email estao bugando (falta atualizar activemail)
 

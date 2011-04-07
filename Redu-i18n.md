@@ -5,14 +5,14 @@ Todas as strings da interface devem ser substituidas como no exemplo: "início" 
 
 Atencao por que o yml é sensivel à indentacao.
 
-Atencao2 por que os caracteres podem dar erro ne a string nao estiver entre aspas, ex: page_title: Redu: potentializing your talent. (pau por conta do : apos Redu) =  page_title: "Redu: potentializing your talent." OK
+Atencao2 por que os caracteres podem dar erro se a string nao estiver entre aspas, ex: page_title: Redu: potentializing your talent. (pau por conta do : apos Redu) =  page_title: "Redu: potentializing your talent." OK
 
 Após mudar o arquivo de traducao basta apenas dar refresh no navegador.
 
 **Linguas suportadas:** pt-BR, en-US
 
 ### Referencias:
-Guia: http://guides.rubyonrails.org/i18n.html
+Guia: [[http://guides.rubyonrails.org/i18n.html]]
 
 ### TODO: 
 

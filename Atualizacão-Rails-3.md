@@ -1,12 +1,12 @@
-## Nova tentativa (branch rails-3-0-7)
-### Plugins removidos e sem versão p/ Rails 3
+# Nova tentativa (branch rails-3-0-7)
+## Plugins removidos e sem versão p/ Rails 3
 - vote_fu
 - validation_group
 
-### Plugins removidos e instalados com Gems
+## Plugins removidos e instalados com Gems
 - authlogic
 
-
+# Old
 ### Vantagens:
 
 Javascript nao-obstrusivo, plugins e gems mais atualizados, 

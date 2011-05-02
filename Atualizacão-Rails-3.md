@@ -5,6 +5,7 @@
 
 ## Plugins removidos e instalados com Gems
 - authlogic
+- pagseguro
 
 # Old
 ### Vantagens:

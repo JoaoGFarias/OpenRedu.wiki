@@ -3,6 +3,7 @@
 ### Necessita de upgrade
 - vote_fu
 - validation_group
+
 ### Aparentemente desnecessários
 - translate_routes
 - rails_xss

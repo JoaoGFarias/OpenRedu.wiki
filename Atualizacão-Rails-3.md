@@ -1,11 +1,15 @@
 # Nova tentativa (branch rails-3-0-7)
-## Plugins removidos e sem versão p/ Rails 3
+## Plugins removidos
+### Necessita de upgrade
 - vote_fu
 - validation_group
-
-## Plugins removidos e instalados com Gems
-- authlogic
+### Aparentemente desnecessários
+- translate_routes
+- rails_xss
 - searchlogic
+
+## Plugins removidos e instalados como Gems
+- authlogic
 - pagseguro
 
 ## Gems atualizados

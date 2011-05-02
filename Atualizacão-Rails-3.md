@@ -5,6 +5,7 @@
 
 ## Plugins removidos e instalados com Gems
 - authlogic
+- searchlogic
 - pagseguro
 
 # Old

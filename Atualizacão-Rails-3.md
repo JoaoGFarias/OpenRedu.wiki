@@ -8,6 +8,10 @@
 - searchlogic
 - pagseguro
 
+## Plugins atualizados
+- WillPaginate: provavelmente será necessário mudar a implementação do ``EndlessRenderer``
+- mysql2
+
 # Old
 ### Vantagens:
 

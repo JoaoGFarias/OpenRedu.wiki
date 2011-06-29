@@ -1,4 +1,4 @@
-O Redu utiliza o [Jammit](http://documentcloud.github.com/jammit/) como sitema p/ _asset packaging_. Basicamente ele pega todos arquivos listados em ``config/assets.yml`` (ou ``assets-staging.yml``), comprime e junta todos num mesmo arquivo.
+O Redu utiliza o [Jammit](http://documentcloud.github.com/jammit/) como sitema p/ _asset packaging_. Basicamente ele pega todos arquivos listados em ``config/assets.yml``, comprime e junta todos num mesmo arquivo.
 
 Para que o Jammit funcione corretamente é importante que a cada deploy o script ``jammit-s3`` seja executado. Este comando é rodado automaticamente em produção (através do hook encontrado em ``deploy/before_restart.rb``), e só precisa ser executado manualmente no ambiente de staging.
 

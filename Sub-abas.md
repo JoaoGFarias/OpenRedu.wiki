@@ -5,6 +5,8 @@ Abas que estão dentro de outras abas ou filtros que são utilizados como subaba
 O helper ``real_tabs`` recebe como parâmetro o id da ``div`` que é desejado tornar aba e o título que será representado.
 ``` erb
 <%= real_tabs ["tabs-1", "Biografia"],["tabs-2", "Currículo"], ["tabs-3", "Outra aba"] do %>
+  &bloco
+<% end %>
 ```
 
 É preciso colocar no block do ``real_tabs`` as divs correspondentes das abas com os id's já declarados. Por exemplo: 

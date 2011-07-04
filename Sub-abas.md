@@ -6,6 +6,7 @@ O helper ``real_tabs`` recebe como parâmetro o id da ``div`` que é desejado to
 ``` erb
 <%= real_tabs ["tabs-1", "Biografia"],["tabs-2", "Currículo"], ["tabs-3", "Outra aba"] do %>
 ```
+
 É preciso colocar no block do ``real_tabs`` as divs correspondentes das abas com os id's já declarados. Por exemplo: 
 ``` html
 <div class="clearfix" id="tabs-1">Olá</div> 

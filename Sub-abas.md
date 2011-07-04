@@ -1,7 +1,6 @@
 ## O que são sub-abas
 Abas que estão dentro de outras abas ou filtros que são utilizados como subabas.
-Exemplo:
-![SubAbas](file:///home/tiagolima/Desktop/subabas.png)
+
 ## Helper
 O helper ``real_tabs`` recebe como parâmetro o id da ``div`` que é desejado tornar aba e o título que será representado.
 ``` erb

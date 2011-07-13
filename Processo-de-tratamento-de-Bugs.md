@@ -15,7 +15,7 @@ Para referenciar um bug no Issues do github, basta utilizar a nomenclatura **#n�
 Ao finalizar a resolução de um bug, no commit deve-se utilizar a nomenclatura **Closes #1**. Deste modo, o commit fechará o bug e criará uma ligação entre eles. Exemplo: git commit -m "Inserção do link de 'Abandonar curso' no header de Course. Closes #208"
 
 ##Divisão de áreas
-O Redu foi dividido em áreas para o tratamento dos bugs. Para cada área foi atrelado um peso para expressar a complexidade da mesma.
+O Redu foi dividido em áreas para o tratamento dos bugs. Para cada área foi atrelado um peso para expressar a complexidade da mesma. Em alguns momentos será necessário utilizar o bom senso porque o bug pode envolver mais de uma área. No caso de assossiação a várias áreas, tentem associar o bug encontrado com a área que envolver a maior complexidade. 
 
 ###Áreas:
 

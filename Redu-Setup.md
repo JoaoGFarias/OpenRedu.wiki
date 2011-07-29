@@ -33,6 +33,7 @@ Baixando source:
 $ wget ftp://ftp.ruby-lang.org/pub/ruby/stable-snapshot.tar.gz
 ```
 
+Talvez a versão estável seja a 1.8.8, melhor instalar a 1.8.7.
 ```bash
 $ tar xzf stable-snapshot.tar.gz
 ```

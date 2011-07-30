@@ -67,7 +67,7 @@ Hello
 ```
 
 ###Instalando RubyGems
-Pegar a última versão em: [[Rubyforge RubyGems|http://rubyforge.org/frs/?group_id=126]].
+Pegar a última versão em: [[Rubyforge RubyGems|http://rubyforge.org/frs/?group_id=126]]. A última versão está com alguns problema de compatibilidade, aconselhável utilizar a versão 1.5.2 . Se tentar utilizar a última versão, atualizar aqui.
 
 ```bash
 $ tar xzvf rubygems-x.x.x.tgz
@@ -85,7 +85,7 @@ $ sudo apt-get install libmysql-ruby libmysqlclient-dev
 ###Instalando RMagick
 Esta é uma interface entre Ruby e bibliotecas de processamento de imagem. Para instalar, basta executar a linha abaixo:
 ```bash
-$ sudo apt-get install libmagick9-dev ruby1.8-dev
+$ sudo apt-get install libmagickwand-dev imagemagick ruby1.8-dev
 ```
 
 ###Instalando Bundler Gem

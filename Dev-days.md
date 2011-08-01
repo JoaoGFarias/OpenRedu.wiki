@@ -11,18 +11,13 @@ Abaixo estão os temas que já foram confirmados. As datas estarão disponíveis
 
 ##Upcoming
 
-###jQuery 101
-*por Guilherme Cavalcanti* 
+###Coding Dojo
+*por Guilherme Cavalcanti*
 
-Descrição: Conceitos básicos de JavaScript e jQuery.
+Descrição: finalização do dojo de construção do layout básico utilizando HTML/CSS.
 
-Conteúdo:
-
-1. JavaScript
-2. O bom, o ruim e o feio
-2. DOM
-3. Manipulação do DOM
-4. Eventos
+###Plugins para jQuery
+*por Guilherme Cavalcanti*
 
 ###Scrum 101
 *por André Diniz*

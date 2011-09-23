@@ -3,8 +3,8 @@
 A navegação é definida por:
 
 1. Navegação local
-2. Tabs
-3. Subtabs
+2. Aba
+3. Sub aba
 
 ## Como utilizar
 

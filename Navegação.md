@@ -10,9 +10,10 @@ A navegação é definida por:
 
 Deve ser criado um arquivo de navegação (em config/navigations), onde vão ficar todas as informações relativas a navegação toda.  Este arquivo deve seguir o padrão **{controlador}_navigation.rb**. Caso a navegação seja mais específica como a do painel administrativo de Ambiente, deve seguir o padrão **{controlador}_{nome para especificar}_navigation.rb**.
 
-Exemplo de arquivo de navegação: **config/navigations/user_navigation.rb**:
+Exemplo de arquivo de navegação: **config/navigations/users_navigation.rb**:
 
 ```ruby
+  (...)
   navigation.items do |primary|
     primary.dom_class = 'local-nav'
     (...)

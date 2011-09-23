@@ -93,7 +93,7 @@ Exemplo de uso:
 Para renderizar as abas da navegação do painel administrativo de Ambiente, o arquivo de navegação é **environments_admin_navigation.rb**, a chamada será:
 
 ```ruby
-<%= tabs :environments do %>
+<%= tabs :environments_admin do %>
    (...)
 <% end %>
 ```

@@ -8,7 +8,7 @@ A navegação é definida por:
 
 ## Como utilizar
 
-Deve ser criado um arquivo de navegação (em config/navigations), onde vão ficar todas as informações relativas a navegação toda.  Este arquivo deve seguir o padrão **{controlador}_navigation.rb**. Caso a navegação seja mais específica como a do painel administrativo de Ambiente, deve seguir o padrão **{controlador}_{detalhe}_navigation.rb.
+Deve ser criado um arquivo de navegação (em config/navigations), onde vão ficar todas as informações relativas a navegação toda.  Este arquivo deve seguir o padrão **{controlador}_navigation.rb**. Caso a navegação seja mais específica como a do painel administrativo de Ambiente, deve seguir o padrão **{controlador}_{detalhe}_navigation.rb**.
 
 Exemplo de arquivo de navegação: **config/navigations/user_navigation.rb**:
 
@@ -90,6 +90,7 @@ Eles recebem como argumento o contexto, ou seja, o nome da navegação.
 Exemplo de uso:
 
 Para renderizar as abas da navegação do painel administrativo de Ambiente, o arquivo de navegação é **environments_admin_navigation.rb**, a chamada será:
+
 ```ruby
 <%= tabs :environments do %>
    (...)

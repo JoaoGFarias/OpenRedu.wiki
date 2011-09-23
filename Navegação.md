@@ -15,16 +15,24 @@ Exemplo de arquivo de navegação: **config/navigations/users_navigation.rb**:
 ```ruby
   # (...)
   navigation.items do |primary|
-    primary.dom_class = 'local-nav'
-    # (...)
+      # Classe da ul da navegação local
+      primary.dom_class = 'local-nav'
+      # (...)
       # Primeira navegação: navegação local
+      # Símbolo requisitado pelo plugin, nome do link que aparecerá na navegação local
       primary.item :configurations, 'Configurações',
+      # URL para a qual o link levará
       edit_user_path(current_user),
+      # Classe que será adicionada ao link
       :link => { :class => 'icon-manage_16_18-before' } do |config_nav|
-      config_nav.dom_class = 'clearfix ui-tabs-nav'
       # Segunda navegação: Abas
+      # Classe da ul das abas
+      config_nav.dom_class = 'clearfix ui-tabs-nav'
       config_nav.item :edit, 'Perfil', edit_user_path(@user),
+        # Utilizado para indicar quando está aba deverá ficar selecionada, quando a navegação precisa ficar selecionada 
+        # em URLs além da URL especificada para o link
         :highlights_on => update_action_matcher('users'),
+        # Classe do li da navegação
         :class => 'ui-state-default',
         :link => { :class => "icon-profile_16_18-before"} do |edit_nav|
         # Terceira navegação: Sub abas

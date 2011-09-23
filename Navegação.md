@@ -39,7 +39,7 @@ Exemplo de arquivo de navegação: **config/navigations/user_navigation.rb**:
    (...)
 ```
 
-O primeiro nível é o **navegação local**, o segundo são as **tabs** e o terceiro são as **subtabs**. Os detalhes para utilizar a navegação pode ser visto na [[wiki do simple-navigation]] https://github.com/andi/simple-navigation/wiki/Configuration.
+O primeiro nível é o **navegação local**, o segundo são as **tabs** e o terceiro são as **subtabs**. Os detalhes para utilizar a navegação pode ser visto na https://github.com/andi/simple-navigation/wiki/Configuration.
 
 Caso um dos níveis não seja utilizado em determinada tela, o bloco deve ser utilizado na navegação para manter o padrão. Por exemplo:
 

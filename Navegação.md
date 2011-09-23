@@ -13,10 +13,10 @@ Deve ser criado um arquivo de navegação (em config/navigations), onde vão fic
 Exemplo de arquivo de navegação: **config/navigations/users_navigation.rb**:
 
 ```ruby
-  (...)
+  # (...)
   navigation.items do |primary|
     primary.dom_class = 'local-nav'
-    (...)
+    # (...)
       # Primeira navegação: navegação local
       primary.item :configurations, 'Configurações',
       edit_user_path(current_user),
@@ -37,7 +37,7 @@ Exemplo de arquivo de navegação: **config/navigations/users_navigation.rb**:
           :class => 'ui-state-default',
           :link => { :class => 'icon-cv_16_18-before' }
         end
-   (...)
+   # (...)
 ```
 
 O primeiro nível é o **navegação local**, o segundo são as **abas** e o terceiro são as **sub abas**. Os detalhes para utilizar a navegação pode ser visto na https://github.com/andi/simple-navigation/wiki/Configuration.
@@ -45,6 +45,7 @@ O primeiro nível é o **navegação local**, o segundo são as **abas** e o ter
 Caso um dos níveis não seja utilizado em determinada tela, o bloco deve ser utilizado na navegação para manter o padrão. Por exemplo:
 
 ```ruby
+    # (...)
     # A navegação de Environment não possui sidebar, bloco apenas para
     # manter o padrão
     primary.item :sidebar, 'Sidebar', home_path do |tabs|
@@ -56,7 +57,7 @@ Caso um dos níveis não seja utilizado em determinada tela, o bloco deve ser ut
       tabs.item :account, 'Membros', environment_users_path(@environment),
         :class => 'ui-state-default',
         :link => { :class => "icon-members-gray_32_34-before" } do |users_nav|
-      (...)
+      # (...)
 ```
 
 ## Tabs com detalhes
@@ -64,12 +65,14 @@ Caso um dos níveis não seja utilizado em determinada tela, o bloco deve ser ut
 Para utilizar detalhes na aba (tabs), basta adicionar o hash **:details** ao item da navegação, por exemplo:
 
 ```ruby
+      # (...)
       config_nav.item :plans, 'Planos', user_plans_path(@user),
         :highlights_on => action_matcher(['plans', 'invoices'], 'index'),
         :class => 'ui-state-default',
         :link => { :class => 'icon-plans_16_18-before'},
         :details => { :text => 'detalhes', :class => "details",
           :if => action_matcher('invoices', 'index') }
+      # (...)
 ```
 
 O hash details:
@@ -94,7 +97,7 @@ Para renderizar as abas da navegação do painel administrativo de Ambiente, o a
 
 ```ruby
 <%= tabs :environments_admin do %>
-   (...)
+   <%# (...) %>
 <% end %>
 ```
 

@@ -29,7 +29,7 @@ Exemplo de arquivo de navegação: **config/navigations/users_navigation.rb**:
       # Classe da ul das abas
       config_nav.dom_class = 'clearfix ui-tabs-nav'
       config_nav.item :edit, 'Perfil', edit_user_path(@user),
-        # Utilizado para indicar quando está aba deverá ficar selecionada, quando a navegação precisa ficar selecionada 
+        # Utilizado para indicar quando esta aba deverá ficar selecionada, quando a navegação precisa ficar selecionada 
         # em URLs além da URL especificada para o link
         :highlights_on => update_action_matcher('users'),
         # Classe do li da navegação

@@ -27,7 +27,7 @@ Exemplo de arquivo de navegação: **config/navigations/users_navigation.rb**:
         :highlights_on => update_action_matcher('users'),
         :class => 'ui-state-default',
         :link => { :class => "icon-profile_16_18-before"} do |edit_nav|
-        # Terceira navegação: Subabas
+        # Terceira navegação: Sub abas
         edit_nav.dom_class = 'clearfix ui-tabs-nav'
         edit_nav.item :biography, "Biografia", edit_user_path(@user),
           :highlights_on => update_action_matcher('users'),

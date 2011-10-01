@@ -105,6 +105,7 @@ Existe também um "one command installer" para Unbutu, o [[RailsReady|http://the
 
 ##Mac OS
 Instalar através do [[homebrew | https://github.com/mxcl/homebrew/]]:
+
 * mysql
 * imagemagick
 

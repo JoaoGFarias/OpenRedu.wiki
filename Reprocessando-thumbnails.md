@@ -5,8 +5,8 @@ Para reprocessar os thumbnails de User e Environment, por exemplo, o código aba
 
 ```ruby
 [User, Environment].each do |klass|
-  klass.all.each do |entity|
-    entity.avatar.reprocess! unless entity.avatar.blank?
+  klass.where("avatar_file_name IS NOT ?", nil).each do |entity|
+    entity.avatar.reprocess!
   end
 end
 ```

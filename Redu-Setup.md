@@ -217,6 +217,13 @@ Executar a *rake task migrate* para que todas as tabelas sejam criadas.
 $ rake db:migrate
 ```
 
+##Inicializando os Submodules
+O Redu ainda utiliza alguns plugins que estão como submodules do git (has_friends por exemplo), então precisamos executar dois comandos:
+```bash
+$ git submodule init
+$ git submodule update
+```
+
 ##Inserindo dados essenciais no BD
 Executar a *rake task all* para que todos os dados necessários sejam inseridos no Banco de Dados.
 ```bash

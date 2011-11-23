@@ -14,22 +14,3 @@ Este documento descreve uma metodologia bem simples para tratar os bugs que surg
 Para referenciar um bug no Issues do github, basta utilizar a nomenclatura **#número-do-bug** (#9).
 Ao finalizar a resolução de um bug, no commit deve-se utilizar a nomenclatura **Closes #1**. Deste modo, o commit fechará o bug e criará uma ligação entre eles. Exemplo: git commit -m "Inserção do link de 'Abandonar curso' no header de Course. Closes #208"
 
-##Divisão de áreas
-O Redu foi dividido em áreas para o tratamento dos bugs. Para cada área foi atrelado um peso para expressar a complexidade da mesma. Em alguns momentos será necessário utilizar o bom senso porque o bug pode envolver mais de uma área. No caso de assossiação a várias áreas, tentem associar o bug encontrado com a área que envolver a maior complexidade. 
-
-###Áreas:
-
-1. Hierarquia (8)
-2. Módulo (7)
-3. Pagamento e limites de armazenamento (5)
-4. User (6)
-5. Mensagem (1)
-6. Status (6)
-7. Chat Server (7)
-8. Chat Client (10)
-9. Arquivos de Apoio (3)
-
-###Alocação das áreas
-- Guilherme: Chat Client, Pagamento e Limites de Armazenamento, e Arquivos de Apoio. (Total 18)
-- Juliana: Módulo, Status e User. (Total 19)
-- Tiago: Hierarquia, Chat Server e Mensagem. (Total 16)

@@ -212,7 +212,12 @@ siga essas instrucoes:
 http://www.ninjacoding.net/archive/2010/01/11/the-bundled-mysql.rb-driver-has-been-removed-from-rails.aspx
 
 ##Criando as tabelas
-Executar a *rake task migrate* para que todas as tabelas sejam criadas.
+Executar a *rake task schema load* para que todas as tabelas sejam criadas.
+```bash
+$ rake db:schema:load
+```
+
+Executar a *rake task migrate* para rodar alguma modificação ainda pendente.
 ```bash
 $ rake db:migrate
 ```

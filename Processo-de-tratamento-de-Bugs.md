@@ -14,3 +14,6 @@ Este documento descreve uma metodologia bem simples para tratar os bugs que surg
 Para referenciar um bug no Issues do github, basta utilizar a nomenclatura **#número-do-bug** (#9).
 Ao finalizar a resolução de um bug, no commit deve-se utilizar a nomenclatura **Closes #1**. Deste modo, o commit fechará o bug e criará uma ligação entre eles. Exemplo: git commit -m "Inserção do link de 'Abandonar curso' no header de Course. Closes #208"
 
+##Issues adiados
+Para casos onde o issue depende da alteração da API ou resolução de bugs de terceiros. O label **postponed** pode ser adicionado. A pessoa responsável pelo issue deve reportar o problema para o dono do plugin/gem terceiro e colocar o link nos comentários.
+

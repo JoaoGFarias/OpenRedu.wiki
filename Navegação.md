@@ -91,7 +91,7 @@ O hash details:
 
 ## Action Matcher
 
-Com o intuito de casar padrão com outros actions poderá ser utilizado o método `` action_matcher(...) ``` que receberá como parâmetro um hash de controladores e suas respectivas views, exemplo:
+Com o intuito de casar padrão com outros actions poderá ser utilizado o método ``` action_matcher(...) ``` que receberá como parâmetro um hash de controladores e suas respectivas views, exemplo:
 
 ```ruby
 action_matcher({'environments' => ['show', 'preview']})

@@ -59,7 +59,7 @@ Caso um dos níveis não seja utilizado em determinada tela, o bloco deve ser ut
     primary.item :sidebar, 'Sidebar', home_path do |tabs|
       tabs.dom_class = 'clearfix ui-tabs-nav'
       tabs.item :courses, 'Cursos', environment_path(@environment),
-        :highlights_on => action_matcher(['environments'], ['show', 'preview']),
+        :highlights_on => action_matcher({'environments' => ['show', 'preview']}),
         :class => 'ui-state-default',
         :link => { :class => "icon-course-gray_32_34-before" }
       tabs.item :account, 'Membros', environment_users_path(@environment),
@@ -79,7 +79,7 @@ Para utilizar detalhes na aba (tabs), basta adicionar o hash **:details** ao ite
         :class => 'ui-state-default',
         :link => { :class => 'icon-plans_16_18-before'},
         :details => { :text => 'detalhes', :class => "details",
-          :if => action_matcher('invoices', 'index') }
+          :if => action_matcher({'invoices' =>  ['index']}) }
       # (...)
 ```
 

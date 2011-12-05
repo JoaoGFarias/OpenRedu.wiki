@@ -89,6 +89,14 @@ O hash details:
 * pode ter uma chave **:class** para ser adicionada a div do details. Para seguir o layout atual, a classe "details" deve ser adicionada;
 * pode ter uma chave **:if** passando um Proc que será utilizado para saber quando o detalhe deve ser mostrado.
 
+## Action Matcher
+
+Com o intuito de casar padrão com outros actions poderá ser utilizado o método `` action_matcher(...) ``` que receberá como parâmetro um hash de controladores e suas respectivas views, exemplo:
+
+```ruby
+action_matcher({'environments' => ['show', 'preview']})
+```
+
 ## Renderizando
 
 Para renderizar a navegação, basta utilizar um dos seguintes helpers:

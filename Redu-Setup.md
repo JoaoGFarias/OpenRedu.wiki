@@ -19,51 +19,17 @@ Os requisitos necessários são:
 6. Git e SSH
 
 #Instalações do ambiente
-##Ubuntu
+##Ubuntu 11.10
 
-###Instalando Ruby 1.8.7
+### Instalando a RVM
 
-Pacotes pré-requeridos:
+Siga o tutorial descrito no site:
 ```bash
-$ sudo apt-get install build-essential libssl-dev libreadline5-dev zlib1g-dev
+http://beginrescueend.com/rvm/install/
 ```
-
-Baixando source:
+## Instalando o ruby 1.8.8
 ```bash
-$ wget ftp://ftp.ruby-lang.org/pub/ruby/stable-snapshot.tar.gz
-```
-
-Talvez a versão estável seja a 1.8.8, melhor instalar a 1.8.7.
-```bash
-$ tar xzf stable-snapshot.tar.gz
-```
-
-Compilando e instalando:
-```bash
-$ cd ruby/
-$ ./configure
-$ make
-$ sudo make install
-```
-
-Verificando instalação:
-```bash
-$ ruby -v
-```
-
-Deve mostrar algo do tipo:
-```bash
-ruby 1.8.7p5000 (2009-02-22) [i686-linux]
-```
-
-Verificando bibliotecas:
-```bash
-$ ruby -ropenssl -rzlib -rreadline -e "puts :Hello"
-```
-
-Deve mostrar:
-```bash
-Hello
+rvm install 1.8.7
 ```
 
 ###Instalando RubyGems

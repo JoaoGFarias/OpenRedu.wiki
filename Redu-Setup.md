@@ -27,7 +27,7 @@ Siga o tutorial descrito no site:
 ```bash
 http://beginrescueend.com/rvm/install/
 ```
-### Instalando o ruby 1.8.8
+### Instalando o ruby 1.8.7
 ```bash
 rvm install 1.8.7
 ```

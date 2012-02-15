@@ -92,7 +92,7 @@ end
 ```
 
 ###Quebra de linha
-Cada linha deve ter no máximo 85 colunas, salvo exceções que esta mofidicação traga pioras na legibilidade do código.
+Cada linha deve ter no máximo 80 colunas, salvo exceções que esta mofidicação traga pioras na legibilidade do código.
 
 Exemplo de exceção:
 ```ruby

@@ -149,3 +149,5 @@ Evitar lógica nas *views*, elas devem ser simples. Para isso deve-se utilizar o
 [[http://github.com/chneukirchen/styleguide/blob/master/RUBY-STYLE]]
 
 [[http://adzdavies.blogspot.com/2007/11/rails-coding-standard.html]]
+
+Referência indicada pelo github: [[https://github.com/styleguide/ruby]]

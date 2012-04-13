@@ -21,51 +21,92 @@ Os requisitos necessários são:
 #Instalações do ambiente
 ##Ubuntu 11.10
 
-### Instalando a RVM
+### 1) Executar comandos no terminal (bash)
 
-Siga o tutorial descrito no site:
-```bash
-http://beginrescueend.com/rvm/install/
 ```
-### Instalando o ruby 1.8.7
-```bash
-rvm install 1.8.7
+$ sudo apt-get install libssl-dev libreadline6-dev zlib1g-dev
 ```
 
-###Instalando RubyGems
-Pegar a última versão em: [[Rubyforge RubyGems|http://rubyforge.org/frs/?group_id=126]]. A última versão está com alguns problema de compatibilidade, aconselhável utilizar a versão 1.5.2 . Se tentar utilizar a última versão, atualizar aqui.
-
-```bash
-$ tar xzvf rubygems-x.x.x.tgz
-$ cd rubygems-x.x.x
-$ sudo ruby setup.rb
+```
+$ bash -s stable < <(curl -s https://raw.github.com/wayneeseguin/rvm/master/binscripts/rvm-installer) 
 ```
 
-###Instalando MySQL
-Basta instalá-lo através do apt-get:
-```bash
-$ sudo apt-get install mysql-server mysql-client
-$ sudo apt-get install libmysql-ruby libmysqlclient-dev
+```
+$ echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm" # Load RVM function' >> ~/.bash_profile
 ```
 
-###Instalando RMagick
-Esta é uma interface entre Ruby e bibliotecas de processamento de imagem. Para instalar, basta executar a linha abaixo:
-```bash
-$ sudo apt-get install libmagickwand-dev imagemagick ruby1.8-dev
+```
+$ source .bash_profile
 ```
 
-###Instalando Bundler Gem
-Este Gem é usado, pois através deste dele todos os Gems utilizados no Redu são instalados automaticamente.
-```bash
-$ sudo gem install bundler
+### 2) Instalar a versão 1.8.7 do ruby com
+
+```
+$ rvm install 1.8.7
 ```
 
-###Instalando o Git e SSH
-Utilizamos o Git como sistema de controle de versão, portanto ele deve ser instalado. Além disso, é indicado instalar SSH para fazer a comunicação com o [[github.com]], local onde se encontra o código do Redu.
-```bash
-$ sudo apt-get install git-core git-svn ssh
+```
+$ rvm use 1.8.7
 ```
 
+```
+$ rvm --default use 1.8.7
+```
+
+**Obs:** O RVM vai mostrar um comando no prompt para instalar alguns pacotes de desenvolvimento, copie e cole e aguarde instalar
+
+### 3) Instalar o MySQL
+
+```
+$ sudo apt-get install mysql-client mysql-server libmysqlclient-dev
+```
+
+### 4) Instalar o SQLite3 (opcional)
+
+**Obs:** O SQLite3 é um SGBD portátil. É lento mas bem menos custoso que o MySQL. Geralmente é a opção default quando se gera um projeto rails.
+
+```
+$ sudo apt-get install libsqlite3-dev
+```
+
+### 4) Instalar o Rails
+
+```
+$ gem install rails --version 3.0.11
+```
+
+## Instalação do git
+
+```
+$ sudo apt-get install git-core
+```
+
+**Obs:** Configurar o git e as chaves SSH de acordo com este tutorial do GitHub
+
+http://github.com/guides/providing-your-ssh-key
+
+
+## Criando um projeto Rails
+
+### 1) Começar o projeto com os comandos
+
+```
+$ rails new nomedomeuprojeto
+```
+
+```
+$ cd nomedomeuprojeto
+```
+
+```
+$ bundle install
+```
+
+### 2) Seu projeto já está criado e pode ser iniciado com
+
+```
+$ rails server
+```
 ### Outras referências
 Existe também um "one command installer" para Unbutu, o [[RailsReady|http://thechangelog.com/post/2857400260/railsready-setup-script-to-get-ruby-and-rails-running?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+RubyInside+(Ruby+Inside)#content]]
 

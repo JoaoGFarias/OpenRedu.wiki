@@ -72,7 +72,7 @@ $ sudo apt-get install libsqlite3-dev
 ### 4) Instalar o Rails
 
 ```
-$ gem install rails --version 3.0.11
+$ gem install rails --version 3.1.0
 ```
 
 ## Instalação do git
@@ -245,7 +245,7 @@ $ rake bootstrap:all
 ##Iniciando o servidor
 Finalmente, basta iniciar o servidor! (Não esquecer de iniciar o MySQL antes)
 ```bash
-$ ruby script/server
+$ rails s
 ```
 
 #Redu is running, let's code! \o/

@@ -111,6 +111,9 @@ $ rails server
 Existe também um "one command installer" para Unbutu, o [[RailsReady|http://thechangelog.com/post/2857400260/railsready-setup-script-to-get-ruby-and-rails-running?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+RubyInside+(Ruby+Inside)#content]]
 
 ##Mac OS
+
+Antes de instalar o mysql e imagemagick é necessário instalar o XCode, que já contém o git. Para instalar o XCode, é necessário ter acesso a um AppleID e ir página de download do apple developer.
+
 Instalar através do [[homebrew | https://github.com/mxcl/homebrew/]]:
 
 * mysql

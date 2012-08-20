@@ -114,6 +114,9 @@ Existe também um "one command installer" para Unbutu, o [[RailsReady|http://the
 
 Antes de instalar o mysql e imagemagick é necessário instalar o XCode, que já contém o git. Para instalar o XCode, é necessário ter acesso a um AppleID e ir página de download do apple developer.
 
+```bash
+https://developer.apple.com/downloads/index.action#
+```
 Instalar através do [[homebrew | https://github.com/mxcl/homebrew/]]:
 
 * mysql

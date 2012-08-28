@@ -9,7 +9,7 @@ Por enquanto a aplicação de Canvas só pode ser feita pelos desenvolvedores do
 6. Espaço onde o canvas ficará
 
 # Criação do Cliente da Aplicação (ClientApplication)
-1. Acesse http://redu.com.br/oauth_clients/criar e efetue a criação
+1. Acesse http://redu.com.br/oauth_clients/criar e efetue a criação (é necessário ser `redu_admin`)
 2. Repasse ao criador do aplicativo as informações mostradas, se necessário ao aplicativo
 
 # Criação do Canvas /o/

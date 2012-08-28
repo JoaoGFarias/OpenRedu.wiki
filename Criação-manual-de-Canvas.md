@@ -14,9 +14,6 @@ Por enquanto a aplicação de Canvas só pode ser feita pelos desenvolvedores do
 
 # Criação do Canvas /o/
 1. Acesse o servidor e inicie o console do Rails
-2. São necessários três objetos: `ClientApplication`, `Space` e `User`.
-  - O `ClientApplication` você criou no passo anterior
-3. Crie o `Api::Canvas`
-`Api::Canvas.create(:client_application => app, :container => space, :user => user)`
-* O `container` é o espaço onde o canvas ficará
-4. Acesse o espaço e veja o canvas que foi criado. /o/
+2. São necessários três objetos: `ClientApplication`, `Space` e `User`. (O `ClientApplication` você criou no passo anterior)
+3. Crie o `Api::Canvas` (O `container` é o espaço onde o canvas ficará). `Api::Canvas.create(:client_application => app, :container => space, :user => user)`
+4. Acesse o espaço e veja o canvas que foi criado. \o\

@@ -130,7 +130,7 @@ brew install imagemagick
 A instalação é feita pelo comando:
 
 ```
-$ \curl -L https://get.rvm.io | bash -s stable --ruby"
+$ \curl -L https://get.rvm.io | bash -s stable --ruby
 ```
 
 ###Problemas com o Ghostscript no Mac

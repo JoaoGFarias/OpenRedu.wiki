@@ -126,6 +126,9 @@ brew update
 brew install imagemagick
 ```
 
+###Instalar RVM
+A RVM é instalada após digitar o comando "$ \curl -L https://get.rvm.io | bash -s stable --ruby".
+
 ###Problemas com o Ghostscript no Mac
 Se você estiver tendo erros de validação como abaixo em modelos que utilizam o Paperclip, uma possível solução é instalar o Ghostscript.
 

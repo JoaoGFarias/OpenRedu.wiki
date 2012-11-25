@@ -24,7 +24,7 @@ Os requisitos necessários são:
 ### 1) Executar comandos no terminal (bash)
 
 ```
-$ sudo apt-get install libssl-dev libreadline6-dev zlib1g-dev
+$ sudo apt-get install libssl-dev libreadline6-dev zlib1g-dev curl
 ```
 
 ```

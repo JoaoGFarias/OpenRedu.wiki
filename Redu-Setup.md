@@ -209,6 +209,15 @@ $ git clone git@github.com:redu/redu.git
 ```
 
 #Rodando o Redu
+
+##Instalando o mongodb
+```bash
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv 7F0CEB10
+echo "deb http://downloads-distro.mongodb.org/repo/debian-sysvinit dist 10gen" | sudo tee -a /etc/apt/sources.list
+sudo apt-get update
+sudo apt-get install mongodb-10gen
+```
+
 ##Criar arquivo database.yml
 Inicialmente você deve criar uma base de dados para o Redu. Em seguida, escrever o *database.yml*, segundo as configurações do seu Banco de Dados.
 

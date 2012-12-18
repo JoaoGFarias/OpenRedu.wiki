@@ -53,12 +53,18 @@ Deve-se utilizar `SCREAMING_SNAKE_CASE`.
 Deve se utilizar **dois espaços** e não dois tabs.
 
 ###Blocos ERb Ruby
-Deve-se alinhar com o delimitador ERb `%`. Caso seja utilizado `%=`, deve-se alinhar com o `=`.
+Deve-se alinhar com o delimitador ERb `%`.
 ```erb
   <% if something %>
     something
   <% end %>
 ```
+Casos em que o símbolo `=` aparece devem ser alinhados da seguinte maneira:
+```erb
+  <%= link_to 'Reenviar convite', resend_email_user_friendship_path(friendship_item.user, friendship_item),   
+    :remote => true, :method => :post, :class => 'reinvite' %>
+```
+Observe que a linha de baixo continua alinhada com o símbolo `%`.
 
 ###Case Statements
 Deve-se alinhar os `when` e `else` no mesmo nível do `case`.

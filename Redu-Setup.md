@@ -11,7 +11,7 @@ Nesta página você encontrará todos os passos necessários para rodar o Redu e
 
 Os requisitos necessários são:
 
-1. Ruby 1.8.7
+1. Ruby 1.9.3
 2. RubyGems
 3. MySQL
 4. RMagick
@@ -19,7 +19,7 @@ Os requisitos necessários são:
 6. Git e SSH
 
 #Instalações do ambiente
-##Ubuntu 11.10
+##Ubuntu
 
 ### 1) Executar comandos no terminal (bash)
 
@@ -39,18 +39,18 @@ $ echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm" # Load R
 $ source .bash_profile
 ```
 
-### 2) Instalar a versão 1.8.7 do ruby com
+### 2) Instalar a versão 1.9.3 do ruby com
 
 ```
-$ rvm install 1.8.7
-```
-
-```
-$ rvm use 1.8.7
+$ rvm install 1.9.3
 ```
 
 ```
-$ rvm --default use 1.8.7
+$ rvm use 1.9.3
+```
+
+```
+$ rvm --default use 1.9.3
 ```
 
 **Obs:** O RVM vai mostrar um comando no prompt para instalar alguns pacotes de desenvolvimento, copie e cole e aguarde instalar
@@ -169,15 +169,15 @@ Para realizar este procedimento certifique-se que não há outra versão do Ghos
 ##Windows
 Descrevendo rapidamente a instalação no windows.
 
-### Ruby 1.87
-Para o instalar o ruby na versão certa, é muito simples. Pelo site do RubyInstaller, http://rubyinstaller.org/downloads/, você pode pegar a versão desejada, no nosso caso a Ruby 1,87.
+### Ruby 1.9.3
+Para o instalar o ruby na versão certa, é muito simples. Pelo site do RubyInstaller, http://rubyinstaller.org/downloads/, você pode pegar a versão desejada, no nosso caso a Ruby 1.9.3.
 A instalação é muito simples, na base do next -> next.
 
 ### Kit de Desenvolvimento
 No site, http://rubyinstaller.org/downloads/, baixe o Development Kit.
 
 ###Instalando RubyGems
-Acho que já está incluso no Ruby 1.87, depois de instalar o ruby é sempre bom abrir o terminal de ruby e atualizar o gems.
+Acho que já está incluso no Ruby 1.9.3, depois de instalar o ruby é sempre bom abrir o terminal de ruby e atualizar o gems.
 ```bash
 gem update
 ```
@@ -221,10 +221,10 @@ $ git clone git@github.com:redu/redu.git
 
 
 ##Criar arquivo database.yml
-Inicialmente você deve criar uma base de dados para o Redu. Em seguida, escrever o *database.yml*, segundo as configurações do seu Banco de Dados.
+Inicialmente você deve criar uma base de dados para o Redu. Em seguida, escrever o *database.yml*, segundo as configurações do seu Banco de Dados. O arquivo *database.yml.example*, localizado na pasta redu/config, pode ser usado como base. Copie-o, e renomeie para *database.yml*. Caso esteja usando o usuário root do MySQL, basta adicionar a senha deste nos campos *password*.
 
 ##Instalando Gems necessários ao Redu
-Como foi dito anteriormente, esta tarefa é feita pelo Gem Bundler. Portanto, basta executar o seguinte comando:
+Como foi dito anteriormente, esta tarefa é feita pelo Gem Bundler. Portanto, basta navegar para o diretório raiz do projeto e executar o seguinte comando:
 ```bash
 $ bundle install
 ```
@@ -242,6 +242,11 @@ siga essas instrucoes:
 http://www.ninjacoding.net/archive/2010/01/11/the-bundled-mysql.rb-driver-has-been-removed-from-rails.aspx
 
 ##Criando as tabelas
+Executar a *rake task create* para criar os bancos de dados.
+```bash
+$ rake db:create
+```
+
 Executar a *rake task schema load* para que todas as tabelas sejam criadas.
 ```bash
 $ rake db:schema:load

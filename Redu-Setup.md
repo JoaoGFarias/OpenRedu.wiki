@@ -172,35 +172,67 @@ Descrevendo rapidamente a instalação no windows.
 ### Ruby 1.9.3
 Para o instalar o ruby na versão certa, é muito simples. Pelo site do RubyInstaller, http://rubyinstaller.org/downloads/, você pode pegar a versão desejada, no nosso caso a Ruby 1.9.3.
 A instalação é muito simples, na base do next -> next.
+Recomenda-se instalar o Ruby em uma pasta como **C:\Ruby193**
 
 ### Kit de Desenvolvimento
-No site, http://rubyinstaller.org/downloads/, baixe o Development Kit.
+Baixar o DevKit para Ruby 1.9.3 (https://github.com/downloads/oneclick/rubyinstaller/DevKit-tdm-32-4.5.2-20111229-1559-sfx.exe)
+
+Extrair o DevKit para **Ruby193\DevKit** (Pasta de instalação do Ruby) e executar os comandos:
+
+```bash
+cd Ruby193\DevKit
+```
+```bash
+ruby dk.rb init
+```
+```bash
+ruby dk.rb install
+```
 
 ###Instalando RubyGems
 Acho que já está incluso no Ruby 1.9.3, depois de instalar o ruby é sempre bom abrir o terminal de ruby e atualizar o gems.
 ```bash
 gem update
 ```
-###Instalando MySQL
-No site do mysql você encontra um versão cliente para download. E' FORTEMENTE RECOMENDAVEL que voce instale uma versao Mysql community server 5.0.x e NAO a mais recente (5.1.x) . Versoes antigas podem ser encontradas em: http://olex.openlogic.com/packages/mysql/5.0.83
-
-###Instalando RMagick
-Vá nesse site http://rubyforge.org/projects/rmagick/ e baixe rmagick-win32 . Esse arquivo contem o ImageMagick e o RMagick compativel.
-
-Atencao: voce deve instalar o ImageMagick e o gem RMagick A PARTIR DO zip que voce acabou de baixar acima, isso mantem a compatibilidade entre eles.
-
-No arquivo zip, você tera que instalar o ImageMagick(next->next) e depois no README haverá a explicação.
-
-O passo seguinte eh instalar a gem RMagick correspondente a versao do ImageMagick. Essa gem esta localizada no diretorio raiz do zip. Va no console, no path raiz onde voce extraiu o zip e digite: gem install rmagick --local . Isso devera instalar o gem.
-
 
 ###Instalando Bundler Gem
-Este Gem é usado, pois através deste dele todos os Gems utilizados no Redu são instalados automaticamente. É a mesma coisa do Ubuntu.
+Este Gem é usado, pois através deste dele todos os Gems utilizados no Redu são instalados automaticamente.
 ```bash
-$ sudo gem install bundler
+gem install bundler
 ```
 
-Caso de algum problema relacionado ao Rmagick nesse passo, abra o arquivo Gemfile na raiz do projeto Redu e mude 'rmagick 2.12.2' para a versao que voce acabou de instalar acima (tipicamente '2.12.0') salve o arquivo e execute novamente o bundler (bundle install)
+###Instalando RMagick
+Baixe o executável **ImageMagick-6.7.7-0-Q16-windows-dll.exe** (http://ftp.sunet.se/pub/multimedia/graphics/ImageMagick/binaries/).
+
+Esse arquivo contem o ImageMagick e o RMagick compatíveis.
+
+Atenção: você deve instalar o ImageMagick e o gem RMagick A PARTIR DO executável que você acabou de baixar acima, isso mantem a compatibilidade entre eles.
+
+Você terá que instalar o ImageMagick(next->next). De preferencia na pasta **C:/ImageMagick**
+
+O passo seguinte é instalar a gem RMagick correspondente a versão do ImageMagick:
+
+```bash
+gem install rmagick --platform=ruby -- --with-opt-lib=c:/ImageMagick/lib --with-opt-include=c:/ImageMagick/include
+```
+
+###Instalando MySQL
+No site do mysql você encontra um versão cliente para download. É FORTEMENTE RECOMENDÁVEL que você instale uma versão Mysql community server 5.0.x e NÃO a mais recente (5.1.x). Versões antigas podem ser encontradas em: http://olex.openlogic.com/packages/mysql/5.0.83 
+
+Instalar versão 32bits com C-connector.
+
+Copiar **libmysql.dll** da pasta **lib/** da instalação do MySQL para pasta **bin/** do Ruby 1.9.3
+
+Executar o seguinte comando (obs: o "with-mysql-dir" será o diretório onde o C-connector foi instalado)
+
+```bash
+gem install mysql2 --platform=ruby -- --with-mysql-dir='"C:\Program Files (x86)\MySQL\MySQL Connector.C 6.1"'
+```
+
+###Instalando MongoDB
+Baixar a versão 32bits do MongoDB (https://fastdl.mongodb.org/win32/mongodb-win32-i386-2.6.5-signed.msi?_ga=1.1738227.392744678.1415209752)
+
+Seguir o tutorial de instalação http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/
 
 #Baixando o código do Redu
 
@@ -271,7 +303,14 @@ $ rake bootstrap:all
 ```
 
 ##Iniciando o servidor
-Finalmente, basta iniciar o servidor! (Não esquecer de iniciar o MySQL antes)
+Finalmente, basta iniciar o servidor:
+* Iniciar o Mysql
+* Iniciar o MongoDB
+* Iniciar o servidor de busca solr:
+```bash
+rake sunspot:solr:run
+```
+* Iniciar o servidor do Redu:
 ```bash
 $ rails s
 ```

@@ -119,30 +119,94 @@ $ rails server
 ### Outras referências
 Existe também um "one command installer" para Unbutu, o [[RailsReady|http://thechangelog.com/post/2857400260/railsready-setup-script-to-get-ruby-and-rails-running?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed:+RubyInside+(Ruby+Inside)#content]]
 
+
+
 ##Mac OS
 
 Antes de instalar o mysql e imagemagick é necessário instalar o XCode, que já contém o git. Para instalar o XCode, é necessário ter acesso a um AppleID e ir página de download do apple developer.
 
-https://developer.apple.com/downloads/index.action#
-
-Instalar através do [[homebrew | https://github.com/mxcl/homebrew/]]:
-
-* mysql
-* imagemagick
-
-```bash
-brew update
-brew install imagemagick
+###1) Instalar Xcode
+Command Line Tools for Xcode: 
 ```
+$ xcode-select --install 
+```
+https://developer.apple.com/downloads
 
-###Instalar RVM
-A instalação é feita pelo comando:
+###2) RVM 
+RVM é o Ruby enVironment Manager, vai ajudar com as instalações relativas ao Ruby. 
+Para instalar:
 
 ```
-$ \curl -L https://get.rvm.io | bash -s stable --ruby
+$ \curl -sSL https://get.rvm.io | bash
+```
+	
+###3) Ruby
+Cheque sua versão do Ruby com: 
+
+```
+$ ruby -v
+```
+	
+Se sua versão for diferente do Ruby 1.9.3, instale a versão 1.9.3 do Ruby:
+
+```
+$ rvm install ruby 1.9.3
+```
+	
+Use Ruby 1.9.3 como padrão Ruby do seu Mac:
+```
+$ rvm --default use 1.9.3
 ```
 
-###Problemas com o Ghostscript no Mac
+###4) Homebrew
+Instalar Homebrew, gerenciador de pacotes para Mac OS. 
+Referência para Homebrew: http://brew.sh/
+
+```
+$ ruby -e "$(curl -fsSL 
+```
+https://raw.githubusercontent.com/Homebrew/install/master/install)
+
+Após instalar o Homebrew, execute os comandos:
+
+```
+$ brew doctor
+$ brew update
+```
+	
+###5) Instalar o MySQL
+
+```
+$ brew install mysql-client mysql-server libmysqlclient-dev
+```
+
+###6) Instalar o Rails
+
+```
+$ gem install rails --version 3.1.0
+```
+
+###7) Instalar o MongoDB
+	
+```
+$ brew install mongodb
+```
+
+###8) Instalar o bundler
+	
+```
+$ sudo gem install bundler
+```	
+
+###9) Instalar o sqlite (opcional)
+	
+```
+$ brew install sqlite
+```
+
+**Obs:** O SQLite3 é um SGBD portátil. É lento mas bem menos custoso que o MySQL. Geralmente é a opção default quando se gera um projeto rails.
+
+###10) Problemas com o Ghostscript no Mac
 Se você estiver tendo erros de validação como abaixo em modelos que utilizam o Paperclip, uma possível solução é instalar o Ghostscript.
 
 A instalação pode ser feita via [[homebrew|https://github.com/mxcl/homebrew/]]:
@@ -161,8 +225,11 @@ sudo mv gs-8.71-macosx /usr/local/bin/gs
 
 Para realizar este procedimento certifique-se que não há outra versão do Ghostscript instalada.
 
+###11) Instale o Git
+http://git-scm.com/download/mac
 
-
+Obs: Configurar o git e as chaves SSH de acordo com este tutorial do GitHub
+http://github.com/guides/providing-your-ssh-key
 
 
 
@@ -234,6 +301,8 @@ Baixar a versão 32bits do MongoDB (https://fastdl.mongodb.org/win32/mongodb-win
 
 Seguir o tutorial de instalação http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/
 
+
+
 #Baixando o código do Redu
 
 ##Gerando um par de chaves ssh
@@ -257,10 +326,20 @@ Inicialmente você deve criar uma base de dados para o Redu. Em seguida, escreve
 
 ##Instalando Gems necessários ao Redu
 Como foi dito anteriormente, esta tarefa é feita pelo Gem Bundler. Portanto, basta navegar para o diretório raiz do projeto e executar o seguinte comando:
+
+###Mac OS
+```
+$ gem install rubyzip -v '0.9.9'
+$ bundle update therubyracer
+$ bundle install
+```
+	
+###Windows e Ubuntu
 ```bash
 $ bundle install
 ```
- Se você estiver usando o windows, e o RMagick não estiver funcionando. Faça o seguinte:
+
+Se você estiver usando o windows, e o RMagick não estiver funcionando. Faça o seguinte:
 
 1. Copie o arquivo rmagick-2.12.0-x86-mswin32.gem (baixado de http://rubyforge.org/projects/rmagick/) para a pasta c:\Ruby187\lib\ruby\gems\1.8\cache\ e renomei-o para rmagick-2.12.0.gem (sem "-x86-mswin32")
 2. Copie c:\Ruby187\lib\ruby\gems\1.8\gems\rmagick-2.12.0-x86-mswin32\ para c:\Ruby187\lib\ruby\gems\1.8\gems\rmagick-2.12.0\
@@ -273,21 +352,23 @@ Se o MYSQL nao estiver funcionando devido ao erro
 siga essas instrucoes:
 http://www.ninjacoding.net/archive/2010/01/11/the-bundled-mysql.rb-driver-has-been-removed-from-rails.aspx
 
+
 ##Criando as tabelas
-Executar a *rake task create* para criar os bancos de dados.
+###Executar a *rake task create* para criar os bancos de dados.
 ```bash
 $ rake db:create
 ```
 
-Executar a *rake task schema load* para que todas as tabelas sejam criadas.
+###Executar a *rake task schema load* para que todas as tabelas sejam criadas.
 ```bash
 $ rake db:schema:load
 ```
 
-Executar a *rake task migrate* para rodar alguma modificação ainda pendente.
+###Executar a *rake task migrate* para rodar alguma modificação ainda pendente.
 ```bash
 $ rake db:migrate
 ```
+Você pode executar a *rake task migrate* antes da *rake task schema load* caso você tenha problemas com seu *load*.
 
 ##Inicializando os Submodules
 O Redu ainda utiliza alguns plugins que estão como submodules do git (has_friends por exemplo), então precisamos executar dois comandos:
@@ -303,14 +384,25 @@ $ rake bootstrap:all
 ```
 
 ##Iniciando o servidor
-Finalmente, basta iniciar o servidor:
-* Iniciar o Mysql
-* Iniciar o MongoDB
-* Iniciar o servidor de busca solr:
+Finalmente, basta iniciar o servidor: Iniciar o Mysql
+###Inicie o MySQL
+	```
+	$ /usr/local/Cellar/mysql/5.6.21/bin/mysql.server stop
+	$ /usr/local/Cellar/mysql/5.6.21/bin/mysql.server start
+	```
+
+Referências:
+	* Ubuntu: http://askubuntu.com/questions/82374/how-do-i-start-stop-mysql-server 
+	* MacOS: http://osxdaily.com/2014/11/26/start-stop-mysql-commands-mac-os-x/
+	* Windows: http://dev.mysql.com/doc/refman/5.0/en/windows-start-command-line.html
+
+###Inicie o MongoDB
+
+###Iniciar o servidor de busca solr:
 ```bash
 rake sunspot:solr:run
 ```
-* Iniciar o servidor do Redu:
+###Iniciar o servidor do Redu:
 ```bash
 $ rails s
 ```

@@ -277,6 +277,8 @@ Atenção: você deve instalar o ImageMagick e o gem RMagick A PARTIR DO execut�
 
 Você terá que instalar o ImageMagick(next->next). De preferencia na pasta **C:/ImageMagick**
 
+É preciso marcar todas as opções de instalação, com exceção da relacionada com o Perl.
+
 O passo seguinte é instalar a gem RMagick correspondente a versão do ImageMagick:
 
 ```bash
@@ -293,7 +295,7 @@ Copiar **libmysql.dll** da pasta **lib/** da instalação do MySQL para pasta **
 Executar o seguinte comando (obs: o "with-mysql-dir" será o diretório onde o C-connector foi instalado)
 
 ```bash
-gem install mysql2 --platform=ruby -- --with-mysql-dir='"C:\Program Files (x86)\MySQL\MySQL Connector.C 6.1"'
+gem install mysql2 --platform=ruby -- --with-mysql-dir='"C:\Program Files (x86)\MySQL\MySQL Connector C 6.1"'
 ```
 
 ###Instalando MongoDB

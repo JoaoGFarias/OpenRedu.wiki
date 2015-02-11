@@ -48,3 +48,55 @@ Não execute o bundle update. Ele pode atualizar gems que não são mais compat�
 
 #Windows
 Problemas mais comuns encontrados com Windows.
+
+##Problema no bundle install
+
+### Problema na instalação do Git
+Mesmo que você consiga utilizar o Git normalmente para outras funções esse problema pode ocorrer:
+
+```bash
+bundle install
+You need to install git to be able to use gems from git repositories. For help installing git, please refer to Github's tutorial at https://help.github.com/articles/set-up-git/
+```
+
+* O recomendado é desinstalar o Git e seguir cuidadosamente o tutorial https://help.github.com/articles/set-up-git/
+* E depois gerar a chave SSH pelo tutorial https://help.github.com/articles/generating-ssh-keys/
+* Depois disso feito, baixe novamente o branch do Redu.
+
+### Problema no debugger-ruby_core_source
+
+Significa que a sua versão de Ruby não é nativamente suportada pela gem do debugger
+
+```bash
+no source for 'versão do seu ruby' provided with debugger-ruby_core_source gem
+```
+
+Então, altere o diretório para o da gem e execute os seguintes comandos:
+
+```bash
+cd C:\Ruby193\lib\ruby\gems\1.9.1\gems\debugger-ruby_core_source-1.2.2
+```
+```bash
+gem install archive-tar-minitar
+Fetching: archive-tar-minitar-0.5.2.gem (100%)
+Successfully installed archive-tar-minitar-0.5.2
+1 gem installed
+Installing ri documentation for archive-tar-minitar-0.5.2...
+Installing RDoc documentation for archive-tar-minitar-0.5.2...
+```
+```bash
+ruby -v
+```
+```bash
+rake add_source VERSION=1.9.3p550
+```
+
+### Erro de incompatibilidade da gem do mysql2
+
+Baixe o arquivo http://cdn.mysql.com/Downloads/Connector-C/mysql-connector-c-noinstall-6.0.2-win32.zip
+Extraia a **libmysql.dll** da pasta **lib/** para a pasta **bin/** do Ruby 1.9.3
+
+## Caso não consiga iniciar o MongoDb
+```bash
+C:\mongodb\bin\mongod.exe --repair
+```

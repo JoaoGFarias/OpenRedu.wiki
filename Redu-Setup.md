@@ -301,16 +301,19 @@ Baixar a versão 32bits do MongoDB (https://fastdl.mongodb.org/win32/mongodb-win
 
 Seguir o tutorial de instalação http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/
 
-
-
 #Baixando o código do Redu
 
-##Gerando um par de chaves ssh
-Para acessar o cõdigo do Redu no github, é necessário gerar um par de chaves SSH e cadastrar a chave pública no github. Para gerar o par de chaves, basta executar o código abaixo:
+Caso não tenha o Git, instalar seguindo o seguinte tutorial: https://help.github.com/articles/set-up-git/
+
+##Gerando um par de chaves sshm
+Para acessar o código do Redu no github, é necessário gerar um par de chaves SSH e cadastrar a chave pública no github. Para gerar o par de chaves, basta executar o código abaixo:
 ```bash
 $ ssh-keygen
 ```
 Após isso, o par de chaves se encontrará em: `/home/seu_usuario/.ssh`. Você deve pegar a chave pública `id_rsa.pub` e cadastra-lá em **[[Account Settings > SSH Public Keys|https://github.com/account#ssh_bucket]]**.
+
+OBS: Para Windows frequentemente ocorre um problema nesse processo, então seguir o tutorial https://help.github.com/articles/generating-ssh-keys/ para evitar problemas.
+
 
 ##Finalmente baixando o código
 Basta executar o comando *clone* do git:
@@ -402,6 +405,7 @@ Referências:
 ```bash
 rake sunspot:solr:run
 ```
+OBS: A execução do servidor de busca necessita da instalação do JAVA
 ###Iniciar o servidor do Redu:
 ```bash
 $ rails s

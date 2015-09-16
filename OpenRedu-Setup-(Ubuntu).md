@@ -1,4 +1,4 @@
-Nesta página você encontrará todos os passos necessários para rodar o OpenRedu em sua máquina.
+Nesta página você encontrará todos os passos necessários para rodar o OpenRedu em sua máquina Ubuntu.
 
 **Roteiro**
 

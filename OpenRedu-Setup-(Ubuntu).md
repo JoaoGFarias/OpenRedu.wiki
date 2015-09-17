@@ -156,8 +156,6 @@ $ bundle install
 ##Criando as tabelas
 ###Executar a *rake task create* para criar os bancos de dados.
 
-Realize as alterações no código conforme exposto por larissa em: https://github.com/larissapaz/redu/commit/c6a0e0611842c0715ce2ee88c975800db72b3568 
-
 ```
 $ rake db:create
 ```

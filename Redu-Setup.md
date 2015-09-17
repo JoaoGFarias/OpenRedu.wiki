@@ -163,7 +163,7 @@ Instalar Homebrew, gerenciador de pacotes para Mac OS.
 Referência para Homebrew: http://brew.sh/
 
 ```
-$ ruby -e "$(curl -fsSL 
+$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 https://raw.githubusercontent.com/Homebrew/install/master/install)
 

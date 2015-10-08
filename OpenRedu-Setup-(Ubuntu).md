@@ -53,6 +53,12 @@ Deve retornar:
 
 > rvm is a function
 
+Caso contrario, você pode editar manualmente o arquivo ~/.profile acrescentando ao final:
+```
+export PATH="$PATH:$HOME/.rvm/bin" # Add RVM to PATH for scripting
+
+[[ -s "$HOME/.rvm/scripts/rvm" ]] && source "$HOME/.rvm/scripts/rvm" # Load RVM into a shell session *as a function*
+```
 
 ## 3) Instalar a versão 1.9.3 do ruby
 

@@ -3,11 +3,11 @@ Nesta página você encontrará todos os passos necessários para rodar o Redu e
 **Roteiro**
 
 1. Instalações do ambiente
-      1. Ubuntu
-      2. Mac OS
-      3. Windows
-2. Baixando o código do Redu
-3. Rodando o Redu
+      1. [Ubuntu](#ubuntu)
+      2. [Mac OS](#mac-os)
+      3. [Windows](#windows)
+2. [Baixando o código do Redu](#baixando-o-c%C3%B3digo-do-redu)
+3. [Rodando o Redu](#rodando-o-redu)
 
 Os requisitos necessários são:
 

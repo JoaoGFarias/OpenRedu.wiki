@@ -223,7 +223,12 @@ cd ghostscript-8.71-macosx
 sudo mv gs-8.71-macosx /usr/local/bin/gs
 ```
 
-Para realizar este procedimento certifique-se que não há outra versão do Ghostscript instalada.
+Para realizar este procedimento, certifique-se que não há outra versão do Ghostscript instalada.
+Execute o comando abaixo e verifique que uma mensagem de erro, dizendo que o comando gs não pode ser encontrado:
+
+```bash
+gs --version
+``` 
 
 ###11) Instale o Git
 http://git-scm.com/download/mac

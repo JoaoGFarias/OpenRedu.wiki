@@ -22,7 +22,7 @@ Este repositório contem o core do OpenRedu. O OpenRedu-core é a parte central 
 
 ### [Modelo Entidade Relacionamento](https://github.com/OpenRedu/OpenRedu/wiki/Modelo-entidade-relacionamento)
 
-### [Setup](https://github.com/OpenRedu/OpenRedu/wiki/OpenRedu-Setup)
+### [Setup](https://github.com/OpenRedu/OpenRedu/wiki/Redu-Setup)
 
 ### [Issues](https://github.com/OpenRedu/OpenRedu/issues)
 

@@ -150,7 +150,7 @@ $ ruby -v
 Se sua versão for diferente do Ruby 1.9.3, instale a versão 1.9.3 do Ruby:
 
 ```
-$ rvm install ruby 1.9.3
+$ rvm install ruby 1.9.3-p551
 ```
 	
 Use Ruby 1.9.3 como padrão Ruby do seu Mac:
@@ -177,7 +177,7 @@ $ brew update
 ###5) Instalar o MySQL
 
 ```
-$ brew install mysql-client mysql-server libmysqlclient-dev
+$ brew install mysql
 ```
 
 ###6) Instalar o Rails
@@ -211,7 +211,6 @@ Se você estiver tendo erros de validação como abaixo em modelos que utilizam 
 
 A instalação pode ser feita via [[homebrew|https://github.com/mxcl/homebrew/]]:
 ```bash
-brew update
 brew install ghostscript
 ```
 
@@ -332,10 +331,13 @@ $ git clone git@github.com:redu/redu.git
 
 
 ##Criar arquivo database.yml
-Inicialmente você deve criar uma base de dados para o Redu. Em seguida, escrever o *database.yml*, segundo as configurações do seu Banco de Dados. O arquivo *database.yml.example*, localizado na pasta redu/config, pode ser usado como base. Copie-o, e renomeie para *database.yml*. Caso esteja usando o usuário root do MySQL, basta adicionar a senha deste nos campos *password*.
+Inicialmente você deve criar uma base de dados para o Redu. Em seguida, escrever o database.yml, segundo as configurações do seu Banco de Dados. O arquivo database.yml.example, localizado na pasta redu/config, pode ser usado como base. Caso esteja usando o usuário root do MySQL, basta adicionar a senha deste nos campos password. Portanto: 
+Abra o console e vá para a pasta do projeto.
+Renomeie o arquivo ```config/database.yml.example``` por ```config/database.yml```
 
 ##Instalando Gems necessários ao Redu
 Como foi dito anteriormente, esta tarefa é feita pelo Gem Bundler. Portanto, basta navegar para o diretório raiz do projeto e executar o seguinte comando:
+_obs.: para evitar erros de conflito de versões, pode ser necessário prefixar ao comando rake o comando bundle exec_
 
 ###Mac OS
 ```

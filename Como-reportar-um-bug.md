@@ -1,0 +1,1 @@
+O OpenRedu usa o sistema de issues do GitHub para acompanhar problemas na aplicação.

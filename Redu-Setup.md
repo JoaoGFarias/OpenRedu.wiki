@@ -324,7 +324,7 @@ OBS: Para Windows frequentemente ocorre um problema nesse processo, então segui
 ##Finalmente baixando o código
 Basta executar o comando *clone* do git:
 ```bash
-$ git clone git@github.com:redu/redu.git
+$ git clone git@github.com:OpenRedu/OpenRedu.git
 ```
 
 #Rodando o Redu

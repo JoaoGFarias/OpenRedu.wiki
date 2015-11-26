@@ -21,7 +21,7 @@
 ### 2) Em seguida:
 ## ```$ vagrant box add OpenR DevOpenredu-ubuntu_trusty64.box```
 ## ```$ vagrant init OpenR```
-### 3) Perceba que o Vagrant cria um arquivo "Vagrantfile" na pasta OpenR. Edite o vagrantfile adicionando a ### seguinte linha após "config.vm.box = "OpenR", adicione: 
+### 3) Perceba que o Vagrant cria um arquivo "Vagrantfile" na pasta OpenR. Edite o vagrantfile adicionando a seguinte linha após "config.vm.box = "OpenR", adicione: 
 ## ```config.vm.network :forwarded_port, guest: 3000, host: 3000```
 ### OBS: sem as aspas.
 ### 4) Em seguida faça os seguintes comandos pra rodar a VirtualBox com o ambiente:

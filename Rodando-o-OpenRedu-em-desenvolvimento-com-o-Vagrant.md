@@ -12,7 +12,7 @@
 ### Ele já irá pegar a versão mais recente do Vagrant e instalará ela.
 ### 2) Acessando o site do próprio Vagrant:
 ### https://www.vagrantup.com/downloads.html
-### Selecione a versão de acordo com sua placa de vídeo e seu sistema operacional
+### Selecione a versão de acordo com seu processador e seu sistema operacional
 # Adicionando a Box do OpenRedu ao Vagrant
 ## No terminal:
 ### 1) Na pasta dos seus Downloads, crie uma pasta chamada OpenR, usando: 

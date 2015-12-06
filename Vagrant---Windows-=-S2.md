@@ -66,7 +66,7 @@ Para levantar a instância do rails, digite:
 
 Depois, vá para o navegador e digite:
 
-```$ localhost:3000```
+```$ localhost:3001```
 
 A instância deverá estar sendo executada.
 

@@ -1,5 +1,3 @@
-# Processo de atualização do Redu Bootstrap (WIP)
-
 O objetivo deste documento é descrever os passos que devem ser seguidos quando há a necessidade de atualizar a versão do projeto de componentes, o Redu Bootstrap, dentro de outra aplicação Rails como,  por exemplo, o OpenRedu.
 
 ### Problemática

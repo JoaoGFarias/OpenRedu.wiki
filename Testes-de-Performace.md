@@ -1,4 +1,4 @@
-#Testes de perfomance
+#Testes de perfomace
 O teste de perfomance é utilizado para averiguar a carga de requisições que o servidor pode suportar. Para fazer estes testes será utilizado o Apache Jmeter que é uma aplicação para testes de perfomances. Para facilitar a criação de testes, é utilizado o ruby-jmeter, que é o Jmeter sendo rodado via Ruby. Todas os procedimentos aqui documentados são referentes a Mac. 
 
 ##Instalação

@@ -2,20 +2,20 @@
 O teste de perfomance é utilizado para averiguar a carga de requisições que o servidor pode suportar. Para fazer estes testes será utilizado o Apache Jmeter que é uma aplicação para testes de perfomances. Para facilitar a criação de testes, é utilizado o ruby-jmeter, que é o Jmeter sendo rodado via Ruby. Todas os procedimentos aqui documentados são referentes a Mac. 
 
 ##Instalação
-Após a instalação dos componentes do OpenRedu, basta rodar, para instalar a versão ruby do jmeter:
-  `gem install ruby-jmeter`
+Após a instalação dos componentes do OpenRedu, basta rodar, para instalar a versão ruby do jmeter:  
+`gem install ruby-jmeter`
 
-O ruby-jmeter não vem com todas as funcionalidades da versão base do jmeter, então é necessário instalá-lo:
-  `brew install jmeter`
+O ruby-jmeter não vem com todas as funcionalidades da versão base do jmeter, então é necessário instalá-lo:  
+`brew install jmeter`
 
 ##Utilização
 Para utilizar o jmeter é necessário antes criar um teste, um exemplo (comentado) pode ser encontrado em 
 tests/StressTest/LoginTest.rb
-Para criar o teste a partir deste arquivo ruby basta bulidar como ruby (note que o teste será criado na pasta onde o comando estiver sendo chamado, no exemplo a seguir ela será criada no root do projeto):``
-  `ruby tests/StressTest/LoginTest.rb`
+Para criar o teste a partir deste arquivo ruby basta bulidar como ruby (note que o teste será criado na pasta onde o comando estiver sendo chamado, no exemplo a seguir ela será criada no root do projeto):  
+`ruby tests/StressTest/LoginTest.rb`
 
-Aparecerá uma mensagem confirmando a criação do teste (caso o jmeter não tenha sido instalado, poderá ocorrer um erro nesta etapa)
-  `INFO -- : Test plan saved to: jmeter.jmx`
+Aparecerá uma mensagem confirmando a criação do teste (caso o jmeter não tenha sido instalado, poderá ocorrer um erro nesta etapa)  
+`INFO -- : Test plan saved to: jmeter.jmx`
 
 Para rodar o arquivo de teste é necessário utilizar o Jmeter-GUI, para abrí-lo basta fazer:
 jmeter

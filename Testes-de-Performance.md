@@ -3,19 +3,19 @@ O teste de perfomance é utilizado para averiguar a carga de requisições que o
 
 ##Instalação
 Após a instalação dos componentes do OpenRedu, basta rodar, para instalar a versão ruby do jmeter:
-    `gem install ruby-jmeter`
+  `gem install ruby-jmeter`
 
 O ruby-jmeter não vem com todas as funcionalidades da versão base do jmeter, então é necessário instalá-lo:
-    `brew install jmeter`
+  `brew install jmeter`
 
 ##Utilização
 Para utilizar o jmeter é necessário antes criar um teste, um exemplo (comentado) pode ser encontrado em 
 tests/StressTest/LoginTest.rb
 Para criar o teste a partir deste arquivo ruby basta bulidar como ruby (note que o teste será criado na pasta onde o comando estiver sendo chamado, no exemplo a seguir ela será criada no root do projeto):``
-    `ruby tests/StressTest/LoginTest.rb`
+  `ruby tests/StressTest/LoginTest.rb`
 
 Aparecerá uma mensagem confirmando a criação do teste (caso o jmeter não tenha sido instalado, poderá ocorrer um erro nesta etapa)
-    `INFO -- : Test plan saved to: jmeter.jmx`
+  `INFO -- : Test plan saved to: jmeter.jmx`
 
 Para rodar o arquivo de teste é necessário utilizar o Jmeter-GUI, para abrí-lo basta fazer:
 jmeter
@@ -49,6 +49,9 @@ Existem dois resultados principais:
 
 ##Entendendo
 Para a maioria dos stress tests as variáveis mais importantes são Throughput (que mede a quantidade de requisições por tempo) e Error %(caso este valor fique muito alto, quer dizer que o servidor provavelmente não está conseguindo lidar com as requisições, ou que os testes foram feitos errados, neste caso seria 100%). Note que todas as outras variáveis também são relevantes para o processo, mas de forma geral elas variam muito de caso a caso.
+
+##Teste em servidor
+Para testes em servidores reais é necessário que o teste funcione de maneira distribuída, porque de forma geral um único cliente iria parar de funcionar antes que o servidor passasse por uma situação de muitas requisições.
 
 ##Referencias
 * https://github.com/flood-io/ruby-jmeter

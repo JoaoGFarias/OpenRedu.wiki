@@ -54,6 +54,6 @@ Para a maioria dos stress tests as variáveis mais importantes são Throughput (
 Para testes em servidores reais é necessário que o teste funcione de maneira distribuída, porque de forma geral um único cliente iria parar de funcionar antes que o servidor passasse por uma situação de muitas requisições.
 Para ver mais sobre isso, basta checar a [página de testes distribuídos do jmeter].(http://jmeter.apache.org/usermanual/jmeter_distributed_testing_step_by_step.pdf)
 
-##Referencias
+##Referências
 * https://github.com/flood-io/ruby-jmeter
 * http://jmeter.apache.org/usermanual/component_reference.html#Summary_Report

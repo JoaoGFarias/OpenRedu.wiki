@@ -14,3 +14,11 @@ As tags usadas no projeto são as seguintes:
 * @automated - Indicam cenários que tem todos os passos automatizados
 * @tobeautomated - Indicam cenários automatizáveis que ainda tem passos indefinidos
 * @manual - Indicam cenários que tem passos manuais, implementados com a [função ask](http://technicaldebt.com/manual-cucumber-tests/)
+
+Para rodar apenas os testes automatizados, excluindo os manuais, rode o comando:
+
+```
+cucumber --tags @automated --tags ~@manual
+```
+
+Mais informações sobre como rodar um sub-conjunto dos cenários usando tags podem ser encontradas na documentação do Cucumber: [Cucumber Tags](https://github.com/cucumber/cucumber/wiki/Tags)
